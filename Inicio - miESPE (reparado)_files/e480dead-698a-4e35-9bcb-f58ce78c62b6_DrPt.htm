@@ -1,0 +1,128 @@
+<html lang="es"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"><meta charset="utf-8"><title>Notificaciones</title></head><body><meta charset="utf-8"><title>Notificaciones</title><meta charset="utf-8"><title>Notificaciones</title>
+
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calificaciones</title>
+
+  <!-- Tipografía institucional -->
+  <link href="6e2ad584-73f7-4134-bcb6-762f322fce0a_data/css2_DrPt.css" rel="stylesheet">
+
+  <style>
+    :root {
+      /* Paleta institucional */
+      --color-primario: #1E3A8A;     /* Azul institucional */
+      --color-secundario: #2563EB;   /* Azul medio */
+      --color-fondo: #F3F4F6;        /* Fondo neutro */
+      --color-texto: #111827;        /* Texto principal */
+      --color-acento: #FBBF24;       /* Dorado suave */
+      --color-exito: #10B981;
+      --color-error: #DC2626;
+      --color-info: #3B82F6;
+    }
+
+    body {
+      background-color: var(--color-fondo);
+      font-family: 'Inter', sans-serif;
+      color: var(--color-texto);
+      margin: 0;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .card {
+      width: 360px;
+      background-color: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: 130px;
+      object-fit: contain;
+      background-color: var(--color-fondo);
+      padding: 10px;
+    }
+
+    .card-content {
+      padding: 0px 15px 15px;
+    }
+
+    .card h3 {
+      color: var(--color-primario);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .button-group {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .button-group a {
+      flex: 1;
+      padding: 10px 0;
+      border-radius: 8px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 600;
+      font-size: 0.9em;
+      transition: background-color 0.3s ease;
+    }
+
+    /* Botones principales */
+    .btn-primario {
+      background-color: var(--color-secundario);
+    }
+    .btn-primario:hover {
+      background-color: var(--color-primario);
+    }
+
+    /* Botones secundarios (acento dorado) */
+    .btn-acento {
+      background-color: #FBBF24;
+      color: #111827;
+      font-weight: 600;
+      border: 1px solid #E5A900;
+    }
+    .btn-acento:hover {
+      background-color: #FACC15;
+    }
+
+    @media (max-width: 768px) {
+      .card {
+        width: 100%;
+        max-width: 360px;
+      }
+    }
+  </style>
+
+
+
+  <!-- Card 1 -->
+  <div class="card">
+    <img src="e480dead-698a-4e35-9bcb-f58ce78c62b6_data/laptop-2592500_1280_DrPt.jpg" alt="Ilustración de un docente">
+    <div class="card-content">
+      <div class="button-group">
+        <a href="https://noti-apps.espe.edu.ec/" target="_blank" rel="noopener" class="btn-primario">Notificaciones</a>
+      </div>
+    </div>
+  </div>
+
+</body></html>

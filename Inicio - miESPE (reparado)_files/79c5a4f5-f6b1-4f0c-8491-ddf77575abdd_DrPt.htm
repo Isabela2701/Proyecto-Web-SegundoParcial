@@ -1,0 +1,383 @@
+<html lang="es"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"><meta charset="utf-8"><title>Búsqueda de NRCs</title><style>body{margin:0;padding:0;}</style></head><body><meta charset="utf-8"><title>Búsqueda de NRCs</title><style>body{margin:0;padding:0;}</style><meta charset="utf-8"><title>Búsqueda de NRCs</title><style>body{margin:0;padding:0;}</style>
+
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: transparent;
+      overflow: hidden;
+    }
+
+   
+    .nrc-wrapper {
+      width: 100%;
+      height: 100%;
+      min-height: 100%;
+      display: flex;
+      align-items: stretch;
+      justify-content: center;
+      padding: 8px;
+    }
+
+
+    .nrc-card {
+      width: 100%;
+      height: 100%;
+      min-height: 0;
+
+      display: flex;
+      flex-direction: column;
+
+      padding: clamp(18px, 4vw, 32px);
+
+      background: linear-gradient(
+        135deg,
+        #ffffff 0%,
+        #f7f9fc 100%
+      );
+
+      border-radius: 22px;
+      border: 1px solid rgba(0, 0, 0, 0.06);
+
+      box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.08);
+
+      overflow: hidden;
+    }
+
+    .nrc-header {
+      flex-shrink: 0;
+      text-align: center;
+      margin-bottom: clamp(18px, 4vh, 28px);
+    }
+
+    .nrc-icon {
+      width: clamp(46px, 8vw, 58px);
+      height: clamp(46px, 8vw, 58px);
+
+      margin: 0 auto clamp(10px, 2vh, 15px);
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      border-radius: 16px;
+
+      background: linear-gradient(
+        135deg,
+        #0066cc,
+        #004a99
+      );
+
+      color: white;
+      font-size: clamp(22px, 4vw, 28px);
+
+      box-shadow:
+        0 8px 18px rgba(0, 102, 204, 0.25);
+    }
+
+    .nrc-title {
+      margin: 0;
+
+      color: #1f2937;
+
+      font-size: clamp(20px, 4vw, 28px);
+      font-weight: 700;
+
+      letter-spacing: -0.5px;
+    }
+
+    .nrc-subtitle {
+      margin: 8px 0 0;
+
+      color: #6b7280;
+
+      font-size: clamp(12px, 2vw, 15px);
+
+      line-height: 1.4;
+    }
+
+    /* OPCIONES */
+    .nrc-options {
+      flex: 1;
+
+      min-height: 0;
+
+      display: grid;
+
+      grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+      gap: clamp(12px, 2vw, 18px);
+    }
+
+    /* BOTÓN / OPCIÓN */
+    .nrc-option {
+      position: relative;
+
+      min-width: 0;
+      min-height: 0;
+
+      display: flex;
+      align-items: center;
+
+      padding: clamp(14px, 3vw, 20px);
+
+      text-decoration: none;
+      color: #1f2937;
+
+      background: #ffffff;
+
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+
+      overflow: hidden;
+
+      transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+    }
+
+    .nrc-option:hover {
+      transform: translateY(-4px);
+
+      border-color: #0066cc;
+
+      box-shadow:
+        0 10px 25px rgba(0, 102, 204, 0.15);
+    }
+
+    .option-icon {
+      width: clamp(42px, 7vw, 52px);
+      height: clamp(42px, 7vw, 52px);
+
+      min-width: clamp(42px, 7vw, 52px);
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      margin-right: clamp(10px, 2vw, 15px);
+
+      border-radius: 14px;
+
+      background: #eaf3ff;
+
+      color: #0066cc;
+
+      font-size: clamp(20px, 4vw, 25px);
+    }
+
+
+    .option-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .option-title {
+      display: block;
+
+      font-size: clamp(15px, 2.5vw, 18px);
+
+      font-weight: 700;
+
+      margin-bottom: 5px;
+    }
+
+    .option-description {
+      display: block;
+
+      font-size: clamp(11px, 1.8vw, 13px);
+
+      color: #6b7280;
+
+      line-height: 1.4;
+    }
+
+    /* FLECHA */
+    .arrow {
+      flex-shrink: 0;
+
+      margin-left: 8px;
+
+      font-size: clamp(18px, 3vw, 22px);
+
+      color: #9ca3af;
+
+      transition:
+        color 0.25s ease,
+        transform 0.25s ease;
+    }
+
+    .nrc-option:hover .arrow {
+      color: #0066cc;
+
+      transform: translateX(4px);
+    }
+
+
+
+    @media (max-width: 520px) {
+
+      .nrc-options {
+        grid-template-columns: 1fr;
+      }
+
+      .nrc-option {
+        min-height: 90px;
+      }
+
+    }
+
+
+    /* ==========================================
+       TARJETAS CON POCO ALTO
+       ========================================== */
+
+    @media (max-height: 500px) {
+
+      .nrc-card {
+        padding: 14px 18px;
+      }
+
+      .nrc-header {
+        margin-bottom: 12px;
+      }
+
+      .nrc-icon {
+        width: 42px;
+        height: 42px;
+        margin-bottom: 7px;
+        font-size: 20px;
+      }
+
+      .nrc-subtitle {
+        margin-top: 4px;
+      }
+
+      .nrc-option {
+        padding: 12px;
+      }
+
+    }
+
+
+
+
+    @media (max-height: 350px) {
+
+      .nrc-subtitle {
+        display: none;
+      }
+
+      .nrc-header {
+        margin-bottom: 10px;
+      }
+
+      .nrc-icon {
+        display: none;
+      }
+
+    }
+
+  </style>
+
+
+
+
+  <div class="nrc-wrapper">
+
+    <div class="nrc-card">
+
+      <!-- CABECERA -->
+      <div class="nrc-header">
+
+        <div class="nrc-icon">
+          🔎
+        </div>
+
+        
+
+        <p class="nrc-subtitle">
+          Selecciona el tipo de búsqueda que deseas realizar
+        </p>
+
+      </div>
+
+
+     
+      <div class="nrc-options">
+
+      
+        <a class="nrc-option" href="https://bannapitest.espe.edu.ec/Reportes/report-pb.php?key=espeMINR" target="_blank" rel="noopener noreferrer">
+
+          <div class="option-icon">
+            🎓
+          </div>
+
+          <div class="option-content">
+
+            <span class="option-title">
+              Grado
+            </span>
+
+            <span class="option-description">
+              Buscar NRCs correspondientes a programas de grado.
+            </span>
+
+          </div>
+
+          <span class="arrow">
+            →
+          </span>
+
+        </a>
+
+
+       
+        <a class="nrc-option" href="https://bannapitest.espe.edu.ec/Reportes/report-pb.php?key=espeBNRC" target="_blank" rel="noopener noreferrer">
+
+          <div class="option-icon">
+            🌎
+          </div>
+
+          <div class="option-content">
+
+            <span class="option-title">
+              Idiomas
+            </span>
+
+            <span class="option-description">
+              Buscar NRCs correspondientes a cursos de idiomas.
+            </span>
+
+          </div>
+
+          <span class="arrow">
+            →
+          </span>
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+</body></html>
