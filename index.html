@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
   <title>Universidad de las Fuerzas Armadas ESPE</title>
   <link rel="stylesheet" href="css/styles.css">
 </head>
+
 <body>
   <!-- Barra superior de accesos: replica la franja verde de la captura -->
   <div class="topbar">
@@ -50,7 +52,8 @@
   <main>
     <!-- Banner principal del campus -->
     <section class="hero" aria-label="Matriz Sangolquí">
-      <img class="hero__image" src="https://www.espe.edu.ec/wp-content/uploads/2026/04/Espe-300x225.png" alt="Vista aérea de la matriz de la ESPE en Sangolquí">
+      <img class="hero__image" src="assets/images/matriz-sangolqui.png"
+        alt="Vista aérea de la matriz de la ESPE en Sangolquí">
       <div class="hero__shade"></div>
       <div class="campus-card">
         <h1>MATRIZ<br><span>SANGOLQUÍ</span></h1>
@@ -67,16 +70,34 @@
       <h2><span>Universidad de las Fuerzas Armadas</span> ESPE</h2>
       <h3>¿Qué quieres estudiar?</h3>
       <form class="filters" action="#oferta">
-        <label><span class="sr-only">Nivel</span><select><option>Nivel</option><option>Tercer nivel</option><option>Cuarto nivel</option></select></label>
-        <label><span class="sr-only">Tipo</span><select><option>Tipo</option><option>Grado</option><option>Posgrado</option></select></label>
-        <label><span class="sr-only">Modalidad</span><select><option>Modalidad</option><option>Presencial</option><option>En línea</option><option>Híbrida</option></select></label>
-        <label><span class="sr-only">Campus</span><select><option>Campus</option><option>Sangolquí</option><option>Latacunga</option><option>Santo Domingo</option></select></label>
+        <label><span class="sr-only">Nivel</span><select>
+            <option>Nivel</option>
+            <option>Tercer nivel</option>
+            <option>Cuarto nivel</option>
+          </select></label>
+        <label><span class="sr-only">Tipo</span><select>
+            <option>Tipo</option>
+            <option>Grado</option>
+            <option>Posgrado</option>
+          </select></label>
+        <label><span class="sr-only">Modalidad</span><select>
+            <option>Modalidad</option>
+            <option>Presencial</option>
+            <option>En línea</option>
+            <option>Híbrida</option>
+          </select></label>
+        <label><span class="sr-only">Campus</span><select>
+            <option>Campus</option>
+            <option>Sangolquí</option>
+            <option>Latacunga</option>
+            <option>Santo Domingo</option>
+          </select></label>
         <button type="submit" class="search-button">⌕ &nbsp; Buscar</button>
       </form>
     </section>
 
     <!-- Investigación e innovación -->
-   ection class="content-section research" id="investigacion">
+    <section class="content-section research" id="investigacion">
       <div class="section-title">
         <h2><span>Investigación</span> e Innovación</h2>
         <p>Generamos conocimiento que transforma la sociedad ecuatoriana y la región.</p>
@@ -84,7 +105,7 @@
       </div>
       <div class="research-grid">
         <article class="research-card">
-          <img src="https://www.espe.edu.ec/wp-content/uploads/2026/04/Espe2-300x225.png" alt="Edificio e instalaciones de la ESPE">
+          <img src="assets/images/portal-investigacion.png" alt="Edificio e instalaciones de la ESPE">
           <div class="research-card__body">
             <h3>Portal de investigación</h3>
             <p>Impulsamos la investigación científica y desarrollo tecnológico en áreas estratégicas.</p>
@@ -92,7 +113,7 @@
           </div>
         </article>
         <article class="research-card">
-          <img src="https://www.espe.edu.ec/wp-content/uploads/2026/03/DJI_20260227142550_0893_D-1-300x169.jpg" alt="Proyecto de robótica e investigación">
+          <img src="assets/images/grupos-investigacion.png" alt="Proyecto de robótica e investigación">
           <div class="research-card__body">
             <h3>Grupos de investigación</h3>
             <p>Grupos de excelencia en sistemas inteligentes, geodinámica interna y externa y más...</p>
@@ -100,7 +121,7 @@
           </div>
         </article>
         <article class="research-card">
-          <img src="https://www.espe.edu.ec/wp-content/uploads/2026/03/DJI_20260224144746_0100_D-300x169.jpg" alt="Investigación en laboratorio">
+          <img src="assets/images/investigacion.png" alt="Investigación en laboratorio">
           <div class="research-card__body">
             <h3>Proyectos de investigación</h3>
             <p>Proyectos activos en áreas de tecnología, ciencias de la vida y seguridad.</p>
@@ -111,7 +132,7 @@
     </section>
 
     <!-- Oferta académica y banda visual -->
-     <s<section class="academic" id="oferta">
+    <section class="academic" id="oferta">
       <div class="academic__heading">
         <h2>Conoce nuestra <span>Oferta académica</span></h2>
         <i></i>
@@ -126,15 +147,21 @@
       </nav>
       <div class="academic-collage" aria-label="Galería de la comunidad universitaria">
         <div class="academic-collage__row academic-collage__row--top">
-          <img src="assets/images/collage-superior-1.jpg" alt="Estudiantes trabajando en un laboratorio de informática">
-          <img src="assets/images/collage-superior-2.jpg" alt="Estudiantes y docentes en un laboratorio">
-          <img src="assets/images/collage-superior-3.jpg" alt="Bandera del Ecuador y campus de la ESPE">
-          <img src="assets/images/collage-superior-4.jpg" alt="Estudiantes de la comunidad universitaria">
+          <img src="assets/images/laboratorios.png" alt="Estudiantes trabajando en un laboratorio de informática">
+          <img src="assets/images/IASA.png" alt="Estudiantes y docentes en un IASA">
+          <div class="academic-video">
+            <iframe src="https://www.youtube.com/embed/mtgqapCyI-0?autoplay=0&mute=0&controls=1&rel=0"
+              title="Video institucional ESPE"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+            </iframe>
+          </div>
+          <img src="assets/images/biblioteca.png" alt="Biblioteca ESPE">
         </div>
         <div class="academic-collage__row academic-collage__row--bottom">
-          <img src="assets/images/collage-inferior-1.jpg" alt="Proyecto de robótica y tecnología">
-          <img src="assets/images/collage-inferior-2.jpg" alt="Ceremonia institucional de la ESPE">
-          <img src="assets/images/collage-inferior-3.jpg" alt="Actividades de formación y vinculación universitaria">
+          <img src="assets/images/robotica.png" alt="Proyecto de robótica y tecnología">
+          <img src="assets/images/ceremonia.png" alt="Ceremonia institucional de la ESPE">
+          <img src="assets/images/vinculacion.png" alt="Actividades de formación y vinculación universitaria">
         </div>
       </div>
     </section>
@@ -144,41 +171,124 @@
       <h2>Historias de éxito Alumni ESPE</h2>
       <div class="alumni-grid">
         <article class="alumni-card">
-          <img src="assets/images/alumni-diego.jpg" alt="Retrato de Diego Méndez">
-          <div><h3>Diego Méndez</h3><p class="degree">PhD. en Tecnología con especialización en Ciberseguridad</p><p>Mi formación en la ESPE fue el motor para alcanzar metas globales en ciberseguridad. Hoy, como Científico Investigador Senior en Factory Mutual, aplico mi doctorado de Purdue para proteger infraestructuras críticas en entornos industriales complejos.</p></div>
+          <img src="assets/images/Diego_Menez.png" alt="Retrato de Diego Méndez">
+          <div>
+            <h3>Diego Méndez</h3>
+            <p class="degree">PhD. en Tecnología con especialización en Ciberseguridad</p>
+            <p>Mi formación en la ESPE fue el motor para alcanzar metas globales en ciberseguridad. Hoy, como Científico
+              Investigador Senior en Factory Mutual, aplico mi doctorado de Purdue para proteger infraestructuras
+              críticas en entornos industriales complejos.</p>
+          </div>
         </article>
         <article class="alumni-card">
-          <img src="assets/images/alumni-jessenia.jpg" alt="Retrato de Jessenia López">
-          <div><h3>Jessenia López</h3><p class="degree">Ingeniera Petroquímica</p><p>Estudiar en una universidad de excelencia como la ESPE me permitió consolidar una base sólida para afrontar retos profesionales. Los sueños que se cumplen son la llave de nuestra libertad.</p></div>
+          <img src="assets/images/Jessenia_Lopez.png" alt="Retrato de Jessenia López">
+          <div>
+            <h3>Jessenia López</h3>
+            <p class="degree">Ingeniera Petroquímica</p>
+            <p>Estudiar en una universidad de excelencia como la ESPE me permitió consolidar una base sólida para
+              afrontar retos profesionales. Los sueños que se cumplen son la llave de nuestra libertad.</p>
+          </div>
         </article>
         <article class="alumni-card">
-          <img src="assets/images/alumni-viviana.jpg" alt="Retrato de Viviana Cristina Párraga Villamar">
-          <div><h3>Viviana Cristina Párraga Villamar</h3><p class="degree">Magíster en Gestión de Sistemas de Información</p><p>Mi paso por la ESPE consolidó mi visión sobre el valor estratégico de los datos. Hoy, como docente e investigadora, aplico Machine Learning para resolver problemas reales.</p></div>
+          <img src="assets/images/Viviana_Cristina.png" alt="Retrato de Viviana Cristina Párraga Villamar">
+          <div>
+            <h3>Viviana Cristina Párraga Villamar</h3>
+            <p class="degree">Magíster en Gestión de Sistemas de Información</p>
+            <p>Mi paso por la ESPE consolidó mi visión sobre el valor estratégico de los datos. Hoy, como docente e
+              investigadora, aplico Machine Learning para resolver problemas reales.</p>
+          </div>
         </article>
         <article class="alumni-card">
-          <img src="assets/images/alumni-alejandro.jpg" alt="Retrato de Alejandro Olmedo Velarde">
-          <div><h3>Alejandro Olmedo Velarde</h3><p class="degree">Ing. en Biotecnología</p><p>La ESPE me dio bases sólidas para mi doctorado en la Universidad de Hawái y posdoctorado en Cornell. El trabajo en equipo es fundamental para acelerar la ciencia.</p></div>
+          <img src="assets/images/Alejandro_Olmedo.png" alt="Retrato de Alejandro Olmedo Velarde">
+          <div>
+            <h3>Alejandro Olmedo Velarde</h3>
+            <p class="degree">Ing. en Biotecnología</p>
+            <p>La ESPE me dio bases sólidas para mi doctorado en la Universidad de Hawái y posdoctorado en Cornell. El
+              trabajo en equipo es fundamental para acelerar la ciencia.</p>
+          </div>
         </article>
       </div>
     </section>
 
     <!-- Noticias -->
     <section class="content-section news">
-      <div class="news-heading"><h2>Noticias <span></span></h2><a href="https://www.espe.edu.ec/">Ver todas las noticias　⊕</a></div>
+      <div class="news-heading">
+        <h2>Noticias <span></span></h2><a href="https://www.espe.edu.ec/">Ver todas las noticias　⊕</a>
+      </div>
       <div class="news-grid">
-        <article class="news-card"><img src="assets/images/noticia-cooperacion.jpg" alt="Representantes en encuentro institucional"><div class="news-card__body"><small>NOTICIAS</small><h3>Fortalecemos la cooperación académica, científica y tecnológica</h3><time>17 Dic 2026</time><b></b></div></article>
-        <article class="news-card"><img src="assets/images/noticia-transformacion.jpg" alt="Evento de transformación digital"><div class="news-card__body"><small>NOTICIAS</small><h3>La transformación digital impulsa nuevas oportunidades para la educación en Ecuador</h3><time>17 Dic 2026</time><b></b></div></article>
-        <article class="news-card"><img src="assets/images/noticia-medicina.jpg" alt="Actividad de formación práctica en medicina"><div class="news-card__body"><small>NOTICIAS</small><h3>La enseñanza de la medicina se fortalece con innovación y aprendizaje práctico</h3><time>17 Dic 2026</time><b></b></div></article>
+        <article class="news-card"><img src="assets/images/representates.png"
+            alt="Representantes en encuentro institucional">
+          <div class="news-card__body"><small>NOTICIAS</small>
+            <h3>Fortalecemos la cooperación académica, científica y tecnológica</h3><time>17 Dic 2026</time><b></b>
+          </div>
+        </article>
+        <article class="news-card"><img src="assets/images/Digital.png"
+            alt="Evento de transformación digital">
+          <div class="news-card__body"><small>NOTICIAS</small>
+            <h3>La transformación digital impulsa nuevas oportunidades para la educación en Ecuador</h3><time>17 Dic
+              2026</time><b></b>
+          </div>
+        </article>
+        <article class="news-card"><img src="assets/images/medicina.png"
+            alt="Actividad de formación práctica en medicina">
+          <div class="news-card__body"><small>NOTICIAS</small>
+            <h3>La enseñanza de la medicina se fortalece con innovación y aprendizaje práctico</h3><time>17 Dic
+              2026</time><b></b>
+          </div>
+        </article>
       </div>
     </section>
 
     <!-- Eventos -->
     <section class="events content-section">
-      <div class="news-heading"><div><h2>Eventos</h2><p>Revisa todas las actividades que ofrece la ESPE para distintos tipos de público.</p></div><a href="https://www.espe.edu.ec/">Ver todos los eventos　›</a></div>
-      <form class="event-filters"><input type="search" placeholder="⌕  Buscar eventos..."><select><option>Todos los tipos</option><option>Encuentro</option><option>Académico</option></select><select><option>Todas las sedes</option><option>Sangolquí</option><option>Latacunga</option><option>Santo Domingo</option></select></form>
+      <div class="news-heading">
+        <div>
+          <h2>Eventos</h2>
+          <p>Revisa todas las actividades que ofrece la ESPE para distintos tipos de público.</p>
+        </div><a href="https://www.espe.edu.ec/">Ver todos los eventos　›</a>
+      </div>
+      <form class="event-filters"><input type="search" placeholder="⌕  Buscar eventos..."><select>
+          <option>Todos los tipos</option>
+          <option>Encuentro</option>
+          <option>Académico</option>
+        </select><select>
+          <option>Todas las sedes</option>
+          <option>Sangolquí</option>
+          <option>Latacunga</option>
+          <option>Santo Domingo</option>
+        </select></form>
       <div class="event-grid">
-        <article class="event-feature"><span class="tag">DESTACADO</span><div><h3>Novena Navideña</h3><span class="event-type">Encuentro</span></div><p>LA UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE INVITA A LA COMUNIDAD UNIVERSITARIA A PARTICIPAR EN LA NOVENA NAVIDEÑA, UN ESPACIO DE ENCUENTRO,...</p><hr><p>▢　diciembre 11, 2026 – diciembre 22, 2026</p><p>⌖　Patera de la Universidad</p><a href="https://www.espe.edu.ec/">Ver detalles →</a></article>
-        <div class="upcoming"><h3>▣　Próximos eventos</h3><div class="event-small"><div><strong>23</strong><small>DIC</small></div><section><span>Encuentro</span><h4>Misa Navideña</h4><p>▢　23 de diciembre</p><p>◷　09:00 hrs.</p><p>⌖　Coliseo Grad. Miguel Iturralde</p><a href="https://www.espe.edu.ec/">Ver detalles →</a></section></div><div class="event-small"><div><strong>23</strong><small>DIC</small></div><section><span>Encuentro</span><h4>Pase del niño</h4><p>▢　23 de diciembre</p><p>◷　10:00 hrs.</p><p>⌖　Coliseo Grad. Miguel Iturralde</p><a href="https://www.espe.edu.ec/">Ver detalles →</a></section></div></div>
+        <article class="event-feature"><span class="tag">DESTACADO</span>
+          <div>
+            <h3>Novena Navideña</h3><span class="event-type">Encuentro</span>
+          </div>
+          <p>LA UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE INVITA A LA COMUNIDAD UNIVERSITARIA A PARTICIPAR EN LA NOVENA
+            NAVIDEÑA, UN ESPACIO DE ENCUENTRO,...</p>
+          <hr>
+          <p>▢　diciembre 11, 2026 – diciembre 22, 2026</p>
+          <p>⌖　Patera de la Universidad</p><a href="https://www.espe.edu.ec/">Ver detalles →</a>
+        </article>
+        <div class="upcoming">
+          <h3>▣　Próximos eventos</h3>
+          <div class="event-small">
+            <div><strong>23</strong><small>DIC</small></div>
+            <section><span>Encuentro</span>
+              <h4>Misa Navideña</h4>
+              <p>▢　23 de diciembre</p>
+              <p>◷　09:00 hrs.</p>
+              <p>⌖　Coliseo Grad. Miguel Iturralde</p><a href="https://www.espe.edu.ec/">Ver detalles →</a>
+            </section>
+          </div>
+          <div class="event-small">
+            <div><strong>23</strong><small>DIC</small></div>
+            <section><span>Encuentro</span>
+              <h4>Pase del niño</h4>
+              <p>▢　23 de diciembre</p>
+              <p>◷　10:00 hrs.</p>
+              <p>⌖　Coliseo Grad. Miguel Iturralde</p><a href="https://www.espe.edu.ec/">Ver detalles →</a>
+            </section>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -186,7 +296,8 @@
     <section class="certifications">
       <h2><span>Certificaciones</span> y Acreditaciones</h2>
       <p>La ESPE garantiza estándares internacionales de calidad en sus procesos académicos y administrativos.</p>
-      <img src="assets/images/acreditaciones-captura.jpg" alt="Logotipos de acreditaciones y certificaciones institucionales">
+      <img src="assets/images/acreditaciones-captura.jpg"
+        alt="Logotipos de acreditaciones y certificaciones institucionales">
     </section>
     <section class="metrics">
       <div><strong>47</strong><span>Carreras de grado</span></div>
@@ -199,16 +310,30 @@
   <footer class="footer" id="contactos">
     <div class="footer__main">
       <div class="footer__logo"><img src="assets/images/logo-espe-blanco.png" alt="ESPE"></div>
-      <div><h3>RECURSOS</h3><a href="https://www.espe.edu.ec/">Mapa del Sitio</a><a href="https://www.espe.edu.ec/">Núcleo de Apoyo<br>Contable y Fiscal</a></div>
-      <div><h3>SEDES</h3><a href="https://www.espe.edu.ec/">Matriz Sangolquí</a><a href="https://www.espe.edu.ec/">Latacunga</a><a href="https://www.espe.edu.ec/">Santo Domingo</a></div>
-      <div><h3>OFERTA ACADÉMICA</h3><a href="#oferta">Grado</a><a href="#oferta">Posgrado</a><a href="#oferta">Formación dual</a><a href="#oferta">Educación continua</a></div>
-      <div><h3>ENLACES EXTERNOS</h3><a href="https://www.espe.edu.ec/">ESPE Innovativa</a></div>
+      <div>
+        <h3>RECURSOS</h3><a href="https://www.espe.edu.ec/">Mapa del Sitio</a><a href="https://www.espe.edu.ec/">Núcleo
+          de Apoyo<br>Contable y Fiscal</a>
+      </div>
+      <div>
+        <h3>SEDES</h3><a href="https://www.espe.edu.ec/">Matriz Sangolquí</a><a
+          href="https://www.espe.edu.ec/">Latacunga</a><a href="https://www.espe.edu.ec/">Santo Domingo</a>
+      </div>
+      <div>
+        <h3>OFERTA ACADÉMICA</h3><a href="#oferta">Grado</a><a href="#oferta">Posgrado</a><a href="#oferta">Formación
+          dual</a><a href="#oferta">Educación continua</a>
+      </div>
+      <div>
+        <h3>ENLACES EXTERNOS</h3><a href="https://www.espe.edu.ec/">ESPE Innovativa</a>
+      </div>
     </div>
-    <div class="footer__bottom"><span>© Universidad de las Fuerzas Armadas ESPE. Todos los derechos reservados.</span><span>Protección de datos / Política de cookies</span><span class="footer__social">▶　in　◎　𝕏　f</span></div>
+    <div class="footer__bottom"><span>© Universidad de las Fuerzas Armadas ESPE. Todos los derechos
+        reservados.</span><span>Protección de datos / Política de cookies</span><span
+        class="footer__social">▶　in　◎　𝕏　f</span></div>
   </footer>
 
   <!-- Botones flotantes de referencia visual -->
   <a class="accessibility" href="#main" aria-label="Accesibilidad">⚝</a>
   <a class="chat" href="https://www.espe.edu.ec/" aria-label="Chat de ayuda">▣</a>
 </body>
+
 </html>
