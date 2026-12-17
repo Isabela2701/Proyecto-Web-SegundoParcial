@@ -1,17 +1,19 @@
-# Recreación estática de la portada ESPE
-
-Proyecto académico de referencia basado en las capturas compartidas y en la estructura visible del portal oficial https://www.espe.edu.ec/.
+# Portal ESPE – recreación académica
 
 ## Estructura
-- `index.html`: estructura semántica de la portada.
-- `css/styles.css`: estilos y diseño adaptable.
-- `assets/images/`: recortes de fotografías, Alumni, noticias, logotipo y acreditaciones extraídos de las capturas aportadas.
+- `index.html`: portada principal.
+- `css/styles.css`: estilos.
+- `assets/images/`: imágenes locales utilizadas directamente por el HTML.
 
-## Cómo abrir
-Abre `index.html` en el navegador. No requiere instalación.
+## Recursos usados
+- `logo-espe-captura.jpg`: logotipo de cabecera.
+- `logo-espe-blanco.png`: versión clara del logotipo para el footer.
+- `alumni-*.jpg`: retratos de las tarjetas Alumni recortados de las capturas entregadas.
+- `noticia-*.jpg`: imágenes de las tres tarjetas de noticias recortadas de las capturas entregadas.
+- `acreditaciones-captura.jpg`: franja de acreditaciones de la captura.
+- Las imágenes de campus e investigación de algunas secciones apuntan a recursos del dominio oficial de ESPE.
 
-## Imágenes
-Las imágenes de investigación/campus enlazan directamente a recursos alojados en `espe.edu.ec` identificados en el portal. Los recortes de Alumni, noticias, logotipo y acreditaciones se obtuvieron de las capturas facilitadas en esta conversación para reproducir la composición visual.
+## Ejecución
+Abre `index.html` con un navegador. Las imágenes locales se cargan desde `assets/images/`; algunas imágenes de campus/investigación requieren conexión a Internet.
 
-## Nota
-Es una recreación académica de la página, no una copia del código fuente ni de los estilos propietarios del portal. Algunos enlaces y controles son demostrativos y deberán conectarse a sus destinos reales en la siguiente fase.
+Esta es una recreación académica basada en las capturas aportadas, no una copia del código fuente propietario del portal oficial.
