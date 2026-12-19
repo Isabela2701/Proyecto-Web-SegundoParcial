@@ -74,3 +74,20 @@
 .alex-hero__caption span:first-child {
   color: #d4ed8c;
 }
+
+.alex-intro__grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 9%;
+  align-items: end;
+}
+
+.alex-intro h2 {
+  max-width: 600px;
+}
+
+.alex-intro__copy p {
+  margin: 0 0 22px;
+  color: var(--muted);
+  font-size: 1.02rem;
+}
