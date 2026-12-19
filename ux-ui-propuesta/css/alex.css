@@ -91,3 +91,42 @@
   color: var(--muted);
   font-size: 1.02rem;
 }
+
+.alex-filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+
+.alex-filters label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 4px 10px;
+  border-right: 1px solid var(--line);
+}
+
+.alex-filters label span {
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.alex-filters select {
+  width: 100%;
+  min-height: 34px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: 0.83rem;
+}
+
+.alex-filters button {
+  align-self: center;
+  white-space: nowrap;
+}
