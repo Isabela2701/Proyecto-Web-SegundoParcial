@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Medios ESPE: Radio ESPE, programación radial, podcast y Club de Radio y Televisión.">
+    <meta name="theme-color" content="#006b45">
+    <title>Medios ESPE | Universidad de las Fuerzas Armadas</title>
+    <link rel="icon" href="images/Icono_ESPE.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/alex.css">
+    <link rel="stylesheet" href="css/isabela.css">
+    <link rel="stylesheet" href="css/edmir.css">
+    <link rel="stylesheet" href="css/medios.css">
+</head>
+
+<body class="medios-page">
+    <div class="utility-bar">
+        <div class="container utility-bar__inner">
+            <div class="utility-links">
+                <a href="atencion.html">Atención, quejas y denuncias</a>
+                <a href="admision.html">Admisión</a>
+                <a href="biblioteca.html">Biblioteca</a>
+                <a href="https://loginprod.espe.edu.ec/authenticationendpoint/login.do" target="_blank"
+                    rel="noopener noreferrer">Mi ESPE ↗</a>
+                <a href="alumni.html">Alumni</a>
+                <a href="medios.html" aria-current="page">Medios</a>
+            </div>
+            <a class="utility-cta" href="admision.html">Postula ahora ↗</a>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <a class="brand" href="index.html" aria-label="ESPE, página de inicio">
+                <img src="images/logo-espe-captura.png" alt="Universidad de las Fuerzas Armadas ESPE">
+            </a>
+            <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Abrir menú">
+            <label class="nav-toggle-label" for="nav-toggle"><span></span><span></span><span></span></label>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="admision.html">Admisión</a>
+                <a href="biblioteca.html">Investigación</a>
+                <a href="https://loginprod.espe.edu.ec/authenticationendpoint/login.do" target="_blank"
+                    rel="noopener noreferrer">Mi ESPE ↗</a>
+                <a href="medios.html" aria-current="page">Medios</a>
+                <a href="alumni.html">Alumni</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="medios-hero">
+            <img src="images/Medios-espe.png" alt="Integrantes de la comunidad ESPE en un espacio de comunicación"
+                class="medios-hero__image">
+            <div class="medios-hero__overlay"></div>
+            <div class="container medios-hero__content">
+                <p class="medios-eyebrow">YO SOY ESPE</p>
+                <h1>Medios <span>ESPE.</span></h1>
+                <p>¡Disfruta de una programación exclusiva para ti!</p>
+                <div class="medios-hero__actions">
+                    <a class="medios-btn medios-btn--green"
+                        href="https://iptv.espe.edu.ec/view/24f381f4-de25-4891-8891-da6619591fa8/" target="_blank"
+                        rel="noopener noreferrer">Radio ESPE <span>↗</span></a>
+                    <a class="medios-btn medios-btn--glass" href="#club-radio-tv">Club de Radio y Televisión
+                        <span>↓</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="medios-hub" aria-label="Explora los medios de la ESPE">
+            <div class="container">
+                <div class="medios-hub__heading">
+                    <p class="medios-eyebrow medios-eyebrow--green">COMUNICACIÓN UNIVERSITARIA</p>
+                    <h2>Explora nuestros <span>medios.</span></h2>
+                    <p>Selecciona una opción para conocer sus contenidos.</p>
+                </div>
+
+                <div class="medios-tabs">
+                    <input type="radio" name="medio" id="tab-radio" checked>
+                    <input type="radio" name="medio" id="tab-programacion">
+                    <input type="radio" name="medio" id="tab-podcast">
+                    <input type="radio" name="medio" id="tab-club">
+                    <input type="radio" name="medio" id="tab-contactos">
+
+                    <nav class="medios-tabs__nav" aria-label="Secciones de Medios ESPE">
+                        <label for="tab-radio"><span class="tab-index">01</span>Radio ESPE</label>
+                        <label for="tab-programacion"><span class="tab-index">02</span>Programación radial</label>
+                        <label for="tab-podcast"><span class="tab-index">03</span>Podcast</label>
+                        <label for="tab-club"><span class="tab-index">04</span>Club RTV</label>
+                        <label for="tab-contactos"><span class="tab-index">05</span>Contactos</label>
+                    </nav>
+
+                    <div class="medios-tabs__panels">
+                        <section class="medios-panel panel-radio" id="radio-espe" aria-labelledby="tab-radio">
+                            <div class="panel-copy">
+                                <p class="medios-eyebrow medios-eyebrow--green">LA VOZ DE TU UNIVERSIDAD</p>
+                                <h3>Radio <span>ESPE.</span></h3>
+                                <p>Radio ESPE optimiza las nuevas tecnologías y se proyecta a la radio online para
+                                    ampliar su cobertura. Su señal permite mantener el contacto con la comunidad
+                                    universitaria y el público en general, difundiendo las actividades que se
+                                    desarrollan en la Universidad de las Fuerzas Armadas ESPE.</p>
+                                <div class="panel-actions panel-actions--audio">
+                                    <p class="audio-label">Escucha la transmisión</p>
+                                    <audio class="radio-player" controls preload="none">
+                                        <source src="audio/radio-espe.mp3" type="audio/mpeg">
+                                        Tu navegador no admite la reproducción de audio.
+                                    </audio>
+                                </div>
+                            </div>
+                            <div class="panel-media panel-media--radio">
+                                <img src="images/ESPE_VOZ.png"
+                                    alt="Imagen relacionada con los medios y la comunicación digital">
+                                <span class="media-caption">Radio ESPE · Señal en línea</span>
+                            </div>
+                            <div class="panel-subsections">
+                                <article><span>01 / PRESENTACIÓN</span>
+                                    <h4>Comunicar e informar</h4>
+                                    <p>La radio online acerca los acontecimientos institucionales y difunde las acciones
+                                        académicas, investigativas, culturales, deportivas y sociales de la ESPE.</p>
+                                </article>
+                                <article><span>02 / QUIÉNES SOMOS</span>
+                                    <h4>Una comunidad conectada</h4>
+                                    <p>Un medio de comunicación universitario que comparte música, noticias, temas de
+                                        interés y contenidos para sus diferentes públicos.</p>
+                                </article>
+                            </div>
+                        </section>
+
+                        <section class="medios-panel panel-programacion" aria-labelledby="tab-programacion">
+                            <div class="panel-heading">
+                                <p class="medios-eyebrow medios-eyebrow--green">RADIO ESPE</p>
+                                <h3>Nuestras <span>programaciones.</span></h3>
+                                <p>Selecciona un espacio musical para consultar su descripción.</p>
+                            </div>
+                            <div class="program-tabs">
+                                <input type="radio" name="programa" id="prog-variada" checked>
+                                <input type="radio" name="programa" id="prog-instrumental">
+                                <input type="radio" name="programa" id="prog-soundtrack">
+                                <input type="radio" name="programa" id="prog-flamenca">
+                                <input type="radio" name="programa" id="prog-kpop">
+
+                                <div class="program-tabs__nav" aria-label="Tipos de programación radial">
+                                    <label for="prog-variada">Música variada</label>
+                                    <label for="prog-instrumental">Música instrumental</label>
+                                    <label for="prog-soundtrack">Soundtrack trip</label>
+                                    <label for="prog-flamenca">Música flamenca</label>
+                                    <label for="prog-kpop">Saranghae K</label>
+                                </div>
+
+                                <div class="program-tabs__content">
+                                    <article class="program-card program-variada">
+                                        <div>
+                                            <p class="medios-eyebrow medios-eyebrow--green">LA VOZ DE TU UNIVERSIDAD</p>
+                                            <h4>Música variada</h4>
+                                            <p>Un recorrido por géneros como merengue, salsa, balada pop en español e
+                                                inglés, rock alternativo, rock sinfónico, música andina, electrónica,
+                                                techno, reggae y dance. Una selección para acompañar las actividades
+                                                académicas y los momentos de esparcimiento.</p>
+                                        </div>
+                                        <img src="images/ESPEctrum.png" alt="Actividad universitaria">
+                                    </article>
+                                    <article class="program-card program-instrumental">
+                                        <div>
+                                            <p class="medios-eyebrow medios-eyebrow--green">LA VOZ DE TU UNIVERSIDAD</p>
+                                            <h4>Música instrumental</h4>
+                                            <p>Un espacio musical para la tranquilidad y el esparcimiento, con
+                                                composiciones basadas en instrumentos y géneros como jazz, blues, new
+                                                age y electrónica.</p>
+                                        </div>
+                                        <img src="images/Radio_Amarrillo.png" alt="Contenido musical y digital">
+                                    </article>
+                                    <article class="program-card program-soundtrack">
+                                        <div>
+                                            <p class="medios-eyebrow medios-eyebrow--green">LA VOZ DE TU UNIVERSIDAD</p>
+                                            <h4>Soundtrack trip</h4>
+                                            <p>Un recorrido por bandas sonoras de películas y series, desde
+                                                composiciones representativas del séptimo arte hasta producciones
+                                                actuales. Un espacio dedicado a la música que acompaña las historias del
+                                                cine.</p>
+                                        </div>
+                                        <img src="images/YO_ESPE.png"
+                                            alt="Imagen de tecnología y producción audiovisual">
+                                    </article>
+                                    <article class="program-card program-flamenca">
+                                        <div>
+                                            <p class="medios-eyebrow medios-eyebrow--green">LA VOZ DE TU UNIVERSIDAD</p>
+                                            <h4>Música flamenca</h4>
+                                            <p>Un acercamiento al arte andaluz que integra canto, guitarra y baile. Este
+                                                espacio presenta ritmos y artistas representativos de una expresión
+                                                musical con una rica mezcla cultural.</p>
+                                        </div>
+                                        <img src="images/flamenco.png" alt="Actividad cultural universitaria">
+                                    </article>
+                                    <article class="program-card program-kpop">
+                                        <div>
+                                            <p class="medios-eyebrow medios-eyebrow--green">LA VOZ DE TU UNIVERSIDAD</p>
+                                            <h4>Saranghae K</h4>
+                                            <p>Un espacio dedicado al K-pop y a la cultura musical coreana, con sus
+                                                exponentes y propuestas que han alcanzado una audiencia internacional.
+                                            </p>
+                                        </div>
+                                        <img src="images/Radio_espe.png" alt="Comunidad universitaria">
+                                    </article>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="medios-panel panel-podcast" aria-labelledby="tab-podcast">
+                            <div class="panel-heading">
+                                <p class="medios-eyebrow medios-eyebrow--green">RADIO ESPE</p>
+                                <h3>Podcast <span>ESPE.</span></h3>
+                                <p>Explora las líneas temáticas de los contenidos de podcast institucionales.</p>
+                            </div>
+                            <div class="podcast-grid">
+                                <article><span>01</span>
+                                    <h4>Campañas</h4>
+                                    <p>Contenidos de comunicación para difundir iniciativas y mensajes institucionales.
+                                    </p>
+                                </article>
+                                <article><span>02</span>
+                                    <h4>Microinformativos</h4>
+                                    <p>Formatos breves para compartir información y actualidad.</p>
+                                </article>
+                                <article><span>03</span>
+                                    <h4>Didácticos</h4>
+                                    <p>Contenidos orientados a explicar y divulgar temas de interés.</p>
+                                </article>
+                                <article><span>04</span>
+                                    <h4>Valores</h4>
+                                    <p>Espacios relacionados con los principios y valores universitarios.</p>
+                                </article>
+                                <article><span>05</span>
+                                    <h4>Divulgación científica</h4>
+                                    <p>Comunicación y acercamiento del conocimiento científico.</p>
+                                </article>
+                                <article><span>06</span>
+                                    <h4>Historia universitaria</h4>
+                                    <p>Contenidos relacionados con la trayectoria e identidad de la ESPE.</p>
+                                </article>
+                            </div>
+                        </section>
+
+                        <section class="medios-panel panel-club" id="club-radio-tv" aria-labelledby="tab-club">
+                            <div class="panel-club__copy">
+                                <p class="medios-eyebrow medios-eyebrow--green">PARTICIPACIÓN ESTUDIANTIL</p>
+                                <h3>Club de Radio y <span>Televisión.</span></h3>
+                                <p>El Club de Radio y Televisión de la Universidad de las Fuerzas Armadas ESPE está
+                                    conformado por estudiantes de distintas carreras. Es un espacio donde sus miembros
+                                    conocen, aprenden y ponen en práctica los procesos de producción del mundo radial y
+                                    televisivo.</p>
+                                <p>Quienes se unen al Club desarrollan habilidades para informar y entretener, trabajan
+                                    en equipo y comparten ideas y propuestas que contribuyen a los ámbitos académico,
+                                    investigativo, de vinculación y entretenimiento.</p>
+                                <p>La participación también fortalece la comunicación institucional y permite dar a
+                                    conocer la gestión de la Universidad.</p>
+                            </div>
+                            <div class="panel-club__image">
+                                <img src="images/representates.png"
+                                    alt="Estudiantes participando en un espacio de comunicación">
+                                <span>Club de Radio y Televisión · ESPE</span>
+                            </div>
+                        </section>
+
+                        <section class="medios-panel panel-contactos" aria-labelledby="tab-contactos">
+                            <div class="panel-heading">
+                                <p class="medios-eyebrow medios-eyebrow--green">ESTAMOS PARA ESCUCHARTE</p>
+                                <h3>Contactos <span>Medios ESPE.</span></h3>
+                                <p>Para consultas sobre los medios y sus actividades, utiliza los canales
+                                    institucionales.</p>
+                            </div>
+                            <div class="contact-card">
+                                <div><span class="contact-symbol">ESPE</span>
+                                    <h4>Universidad de las Fuerzas Armadas</h4>
+                                    <p>Consulta la información institucional y los canales oficiales de contacto.</p>
+                                </div>
+                                <a class="medios-btn medios-btn--green" href="atencion.html">Canales de atención
+                                    <span>↗</span></a>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="medios-external">
+            <div class="container medios-external__inner">
+                <div>
+                    <p class="medios-eyebrow medios-eyebrow--green">ESPE TV · SEÑAL EN VIVO</p>
+                    <h2>ESPE TV</h2>
+                    <p>Conferencias, eventos institucionales, programas académicos y cobertura especial.</p>
+                </div>
+                <div class="medios-external__actions">
+                    <a href="https://iptv.espe.edu.ec/view/24f381f4-de25-4891-8891-da6619591fa8/" target="_blank"
+                        rel="noopener noreferrer">ESPE TV · Señal en vivo <span>↗</span></a>
+                    <a href="https://www.youtube.com/@ESPE.U" target="_blank" rel="noopener noreferrer">Míranos en
+                        nuestro canal <span>↗</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer__main">
+            <div class="footer-brand"><img src="images/logo-espe.png" alt="ESPE">
+                <p>Innovación para la excelencia.</p>
+            </div>
+            <div>
+                <h2>Universidad</h2><a href="admision.html">Admisión</a><a href="atencion.html">Atención a la
+                    comunidad</a><a href="alumni.html">Alumni</a>
+            </div>
+            <div>
+                <h2>Servicios</h2><a href="https://loginprod.espe.edu.ec/authenticationendpoint/login.do"
+                    target="_blank" rel="noopener noreferrer">Mi ESPE ↗</a><a href="biblioteca.html">Biblioteca</a><a
+                    href="medios.html">Medios ESPE</a>
+            </div>
+            <div>
+                <h2>Oferta académica</h2><a href="admision.html">Grado</a><a href="admision.html">Posgrado</a><a
+                    href="admision.html">Educación continua</a>
+            </div>
+            <div>
+                <h2>Portal institucional</h2><a href="https://www.espe.edu.ec/" target="_blank"
+                    rel="noopener noreferrer">espe.edu.ec ↗</a>
+            </div>
+        </div>
+        <div class="container site-footer__bottom"><span>© Universidad de las Fuerzas Armadas ESPE.</span><span>Proyecto
+                académico de rediseño web.</span></div>
+    </footer>
+</body>
+
+</html>

@@ -1,20 +1,276 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description"
-    content="Portal institucional de la Universidad de las Fuerzas Armadas ESPE: oferta académica, investigación, noticias, eventos y vida universitaria.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#00633d">
-  <title>Universidad de las Fuerzas Armadas ESPE</title>
-  <link rel="icon" type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2300633d'/%3E%3Cpath d='M18 20h28v6H18zm4 10h20v6H22zm6 10h8v8h-8z' fill='%23fff'/%3E%3C/svg%3E">
+  <meta name="description" content="Explora la oferta académica, los recursos de biblioteca y la comunidad Alumni de la Universidad de las Fuerzas Armadas ESPE.">
+  <title>ESPE | Universidad de las Fuerzas Armadas</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon-espe.svg">
+  <link rel="preload" as="image" href="./assets/hero-960.avif" imagesrcset="./assets/hero-640.avif 640w, ./assets/hero-960.avif 960w, ./assets/hero-1116.avif 1116w" imagesizes="100vw" type="image/avif" fetchpriority="high">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./home.css">
+  <link rel="stylesheet" href="./visual-refresh.css">
+  <script src="./app.js" defer></script>
+  <script type="module" src="./home.js"></script>
 </head>
+<body class="portal-home">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-<body>
-  <div id="app"></div>
-  <script type="module" src="/src/main.js"></script>
+  <div class="utility-bar">
+    <nav class="container utility-inner" aria-label="Accesos institucionales">
+      <a href="https://www.espe.edu.ec/admision/" target="_blank" rel="noopener">Admisión <span aria-hidden="true">↗</span></a>
+      <a href="./biblioteca.html">Biblioteca</a>
+      <a href="./alumni.html">Alumni</a>
+      <a href="https://miespe.espe.edu.ec/" target="_blank" rel="noopener">Mi ESPE <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+
+  <header class="site-header portal-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="ESPE, ir al inicio">
+        <img src="./assets/logo-espe.avif" width="232" height="71" alt="Universidad de las Fuerzas Armadas ESPE">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span class="menu-icon" aria-hidden="true">☰</span><span class="menu-label">Menú</span>
+      </button>
+      <nav class="primary-nav" id="main-nav" aria-label="Navegación principal">
+        <a href="#inicio" aria-current="location">Inicio</a>
+        <a href="#oferta">Oferta académica</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#alumni">Comunidad Alumni</a>
+        <a href="#noticias">Noticias</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="portal-hero" id="inicio" aria-labelledby="hero-title">
+      <picture class="portal-hero__picture">
+        <source type="image/avif" srcset="./assets/hero-640.avif 640w, ./assets/hero-960.avif 960w, ./assets/hero-1116.avif 1116w" sizes="100vw">
+        <source type="image/webp" srcset="./assets/hero-640.webp 640w, ./assets/hero-960.webp 960w, ./assets/hero-1116.webp 1116w" sizes="100vw">
+        <img src="./assets/hero-960.webp" width="1116" height="464" alt="Campus matriz de la ESPE en Sangolquí" fetchpriority="high" decoding="async">
+      </picture>
+      <div class="portal-hero__shade" aria-hidden="true"></div>
+      <div class="container portal-hero__content">
+        <div class="portal-hero__copy">
+          <p class="portal-kicker"><span aria-hidden="true"></span> Universidad de las Fuerzas Armadas</p>
+          <h1 id="hero-title">Innovación para <span>la excelencia.</span></h1>
+          <p>Formación académica, investigación y comunidad para abrir nuevas oportunidades.</p>
+          <div class="portal-hero__actions">
+            <a class="button button-primary" href="#oferta">Explorar programas <span aria-hidden="true">→</span></a>
+            <a class="button button-secondary" href="./biblioteca.html">Ir a Biblioteca</a>
+          </div>
+        </div>
+        <p class="portal-hero__caption"><span aria-hidden="true">01</span> Matriz Sangolquí · Ecuador</p>
+      </div>
+    </section>
+
+    <section class="portal-intro section" id="accesos" aria-labelledby="access-title">
+      <div class="container">
+        <div class="portal-section-heading">
+          <div>
+            <p class="eyebrow">Accesos directos</p>
+            <h2 id="access-title">Encuentra lo que necesitas</h2>
+          </div>
+          <p>Cuatro rutas frecuentes para empezar sin recorrer todo el sitio.</p>
+        </div>
+        <div class="portal-access-grid">
+          <a class="portal-access-card" href="https://www.espe.edu.ec/admision/" target="_blank" rel="noopener">
+            <span class="portal-access-icon" aria-hidden="true">01</span>
+            <span><strong>Oferta académica</strong><small>Carreras y programas de posgrado</small></span>
+            <span class="portal-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="portal-access-card" href="./biblioteca.html">
+            <span class="portal-access-icon" aria-hidden="true">02</span>
+            <span><strong>Biblioteca</strong><small>Sedes, catálogo y recursos digitales</small></span>
+            <span class="portal-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="portal-access-card" href="./alumni.html">
+            <span class="portal-access-icon" aria-hidden="true">03</span>
+            <span><strong>Comunidad Alumni</strong><small>Beneficios, historias y contacto</small></span>
+            <span class="portal-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="portal-access-card" href="https://miespe.espe.edu.ec/" target="_blank" rel="noopener">
+            <span class="portal-access-icon" aria-hidden="true">04</span>
+            <span><strong>Mi ESPE</strong><small>Plataforma y servicios académicos</small></span>
+            <span class="portal-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="portal-study section" id="oferta" aria-labelledby="study-title">
+      <div class="container">
+        <div class="portal-section-heading portal-section-heading--center">
+          <div>
+            <p class="eyebrow">Buscador académico</p>
+            <h2 id="study-title">¿Qué quieres estudiar?</h2>
+          </div>
+          <p>Combina filtros para explorar la muestra de programas incluida en esta propuesta.</p>
+        </div>
+
+        <form class="portal-filter-form" id="study-form">
+          <div class="portal-filter-main">
+            <label for="program-query">Nombre del programa
+              <input id="program-query" name="query" type="search" autocomplete="off" placeholder="Ej. Ingeniería, medicina…">
+            </label>
+            <label for="program-type">Tipo de programa
+              <select id="program-type" name="type">
+                <option value="">Todos</option>
+                <option value="Grado">Grado</option>
+                <option value="Posgrado">Posgrado</option>
+              </select>
+            </label>
+            <label for="program-campus">Sede
+              <select id="program-campus" name="campus">
+                <option value="">Todas las sedes</option>
+                <option value="Sangolquí">Sangolquí</option>
+                <option value="Latacunga">Latacunga</option>
+                <option value="Santo Domingo">Santo Domingo</option>
+              </select>
+            </label>
+          </div>
+
+          <details class="portal-more-filters">
+            <summary>Más filtros</summary>
+            <div class="portal-filter-extra">
+              <label for="program-modality">Modalidad
+                <select id="program-modality" name="modality">
+                  <option value="">Todas las modalidades</option>
+                  <option value="Presencial">Presencial</option>
+                  <option value="En línea">En línea</option>
+                  <option value="Híbrida">Híbrida</option>
+                </select>
+              </label>
+              <label for="program-level">Nivel
+                <select id="program-level" name="level">
+                  <option value="">Todos los niveles</option>
+                  <option value="Tercer nivel">Tercer nivel</option>
+                  <option value="Cuarto nivel">Cuarto nivel</option>
+                </select>
+              </label>
+            </div>
+          </details>
+
+          <div class="portal-filter-actions">
+            <button class="button button-primary" type="submit">Buscar programas</button>
+            <button class="portal-reset" type="reset">Limpiar filtros</button>
+          </div>
+          <p class="portal-form-note">La lista es una muestra visual. Confirma la oferta vigente en el portal oficial de admisiones.</p>
+        </form>
+
+        <div class="portal-shortcuts" id="program-shortcuts" aria-label="Búsquedas frecuentes"></div>
+        <div class="portal-results" id="program-results" aria-busy="false">
+          <p class="portal-results-hint" id="study-status" aria-live="polite">Elige una búsqueda frecuente o aplica tus filtros para ver coincidencias.</p>
+          <div class="portal-results-grid" id="study-results" hidden></div>
+        </div>
+        <p class="portal-official-link"><a href="https://www.espe.edu.ec/admision/" target="_blank" rel="noopener">Consultar la oferta oficial <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+
+    <section class="portal-resources section" id="recursos" aria-labelledby="resources-title">
+      <div class="container portal-resources__grid">
+        <div class="portal-resources__copy">
+          <p class="eyebrow">Recursos para aprender</p>
+          <h2 id="resources-title">Conocimiento a tu alcance</h2>
+          <p>Explora las sedes bibliotecarias, consulta el catálogo y accede a recursos digitales para acompañar tus estudios e investigación.</p>
+          <a class="button button-primary" href="./biblioteca.html">Conocer las Bibliotecas <span aria-hidden="true">→</span></a>
+          <ul class="portal-resource-points">
+            <li>Directorio de sedes y horarios</li>
+            <li>Catálogo, repositorio y bases científicas</li>
+            <li>Información de servicios y contacto</li>
+          </ul>
+        </div>
+        <a class="portal-resource-image" href="./biblioteca.html">
+          <picture>
+            <source type="image/avif" srcset="./assets/biblioteca-480.avif 480w, ./assets/biblioteca-960.avif 960w" sizes="(min-width: 768px) 46vw, 100vw">
+            <img src="./assets/biblioteca-960.webp" width="960" height="640" alt="Espacio de lectura de la Biblioteca ESPE" loading="lazy" decoding="async">
+          </picture>
+          <span>Explorar Bibliotecas <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="portal-alumni section" id="alumni" aria-labelledby="alumni-title">
+      <div class="container">
+        <div class="portal-section-heading">
+          <div>
+            <p class="eyebrow">Orgullo ESPE</p>
+            <h2 id="alumni-title">Una comunidad que sigue creciendo</h2>
+          </div>
+          <a class="text-link" href="./alumni.html">Descubrir Alumni <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="portal-alumni-grid">
+          <a class="portal-alumni-card" href="./alumni.html">
+            <picture><source type="image/avif" srcset="./src/assets/media/alumni-diego-280.avif"><img src="./src/assets/media/alumni-diego-280.webp" width="280" height="350" alt="Retrato de Diego Méndez" loading="lazy" decoding="async"></picture>
+            <span><strong>Diego Méndez</strong><small>Doctorado en Tecnología</small></span>
+          </a>
+          <a class="portal-alumni-card" href="./alumni.html">
+            <picture><source type="image/avif" srcset="./src/assets/media/alumni-jessenia-280.avif"><img src="./src/assets/media/alumni-jessenia-280.webp" width="280" height="350" alt="Retrato de Jessenia López" loading="lazy" decoding="async"></picture>
+            <span><strong>Jessenia López</strong><small>Ingeniería Petroquímica</small></span>
+          </a>
+          <a class="portal-alumni-card" href="./alumni.html">
+            <picture><source type="image/avif" srcset="./src/assets/media/alumni-viviana-280.avif"><img src="./src/assets/media/alumni-viviana-280.webp" width="280" height="350" alt="Retrato de Viviana Cristina Párraga" loading="lazy" decoding="async"></picture>
+            <span><strong>Viviana Cristina Párraga</strong><small>Gestión de Sistemas de Información</small></span>
+          </a>
+          <a class="portal-alumni-card" href="./alumni.html">
+            <picture><source type="image/avif" srcset="./src/assets/media/alumni-alejandro-280.avif"><img src="./src/assets/media/alumni-alejandro-280.webp" width="280" height="350" alt="Retrato de Alejandro Olmedo" loading="lazy" decoding="async"></picture>
+            <span><strong>Alejandro Olmedo</strong><small>Ingeniería en Biotecnología</small></span>
+          </a>
+        </div>
+        <p class="portal-alumni-note">Cada historia enlaza a la página de la comunidad Alumni.</p>
+      </div>
+    </section>
+
+    <section class="portal-news section" id="noticias" aria-labelledby="news-title">
+      <div class="container">
+        <div class="portal-section-heading">
+          <div>
+            <p class="eyebrow">Actualidad institucional</p>
+            <h2 id="news-title">Noticias ESPE</h2>
+          </div>
+          <a class="text-link" href="https://www.espe.edu.ec/" target="_blank" rel="noopener">Visitar sitio oficial <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="portal-news-grid">
+          <article class="portal-news-card">
+            <img src="./assets/news-representantes.avif" width="480" height="300" alt="Representantes en encuentro institucional" loading="lazy" decoding="async">
+            <div><p class="portal-news-date"><time datetime="2026-12-17">17 dic 2026</time> · Institucional</p><h3>Cooperación académica, científica y tecnológica</h3></div>
+          </article>
+          <article class="portal-news-card">
+            <img src="./assets/news-digital.avif" width="480" height="300" alt="Actividad sobre transformación digital" loading="lazy" decoding="async">
+            <div><p class="portal-news-date"><time datetime="2026-12-17">17 dic 2026</time> · Innovación</p><h3>Transformación digital y nuevas oportunidades educativas</h3></div>
+          </article>
+          <article class="portal-news-card">
+            <img src="./assets/news-medicina.avif" width="480" height="300" alt="Formación práctica en medicina" loading="lazy" decoding="async">
+            <div><p class="portal-news-date"><time datetime="2026-12-17">17 dic 2026</time> · Vida académica</p><h3>Innovación y aprendizaje práctico en medicina</h3></div>
+          </article>
+        </div>
+        <p class="portal-news-note">Las noticias son una muestra visual. Consulta el contenido actualizado en el sitio oficial.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="portal-footer" id="contactos">
+    <div class="container portal-footer__main">
+      <div class="portal-footer__brand">
+        <img src="./assets/logo-espe.avif" width="232" height="71" alt="Universidad de las Fuerzas Armadas ESPE" loading="lazy">
+        <p>Innovación para la excelencia.</p>
+      </div>
+      <div>
+        <h2>Explora</h2>
+        <a href="#oferta">Oferta académica</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#noticias">Noticias</a>
+      </div>
+      <div>
+        <h2>Comunidad</h2>
+        <a href="./biblioteca.html">Biblioteca</a>
+        <a href="./alumni.html">Alumni</a>
+        <a href="https://miespe.espe.edu.ec/" target="_blank" rel="noopener">Mi ESPE <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="container portal-footer__bottom"><span>Universidad de las Fuerzas Armadas ESPE</span><a href="#inicio">Volver al inicio ↑</a></div>
+  </footer>
 </body>
-
 </html>

@@ -52,9 +52,7 @@ onBeforeUnmount(() => {
             Admisión
           </a>
           <a
-            href="https://biblioteca.espe.edu.ec/"
-            target="_blank"
-            rel="noopener"
+            href="./biblioteca.html"
             class="inline-flex min-h-9 items-center rounded-lg px-3 font-semibold text-green-50 transition-colors hover:bg-green-700 hover:text-white"
           >
             Biblioteca
@@ -101,7 +99,7 @@ onBeforeUnmount(() => {
                   Atención, quejas y denuncias
                 </a>
                 <a
-                  href="#alumni"
+                  href="./alumni.html"
                   class="flex min-h-10 items-center rounded-xl px-3 text-[13px] font-semibold transition-colors hover:bg-green-50 hover:text-green-700"
                   @click="closeMore"
                 >

@@ -7,8 +7,11 @@ function setMenuOpen(isOpen) {
   const desktop = desktopNavigation.matches;
   const open = desktop || isOpen;
   menuButton.setAttribute('aria-expanded', String(!desktop && isOpen));
+  menuButton.setAttribute('aria-label', isOpen && !desktop ? 'Cerrar menú de navegación' : 'Abrir menú de navegación');
   navigation.dataset.open = String(open);
   navigation.toggleAttribute('inert', !open);
+  const label = menuButton.querySelector('.menu-label');
+  if (label) label.textContent = isOpen && !desktop ? 'Cerrar' : 'Menú';
 }
 
 if (menuButton && navigation) {
@@ -43,18 +46,14 @@ if (menuButton && navigation) {
       requestAnimationFrame(() => heading.focus({ preventScroll: true }));
     }
   });
+  document.addEventListener('click', (event) => {
+    const open = menuButton.getAttribute('aria-expanded') === 'true';
+    if (open && !navigation.contains(event.target) && !menuButton.contains(event.target)) {
+      setMenuOpen(false);
+    }
+  });
   desktopNavigation.addEventListener('change', () => setMenuOpen(false));
 }
-
-const studyForm = document.querySelector('#study-form');
-const studyStatus = document.querySelector('#study-status');
-studyForm?.addEventListener('submit', (event) => {
-  event.preventDefault();
-  if (!studyForm.reportValidity()) return;
-  const level = studyForm.elements.nivel.value;
-  const modality = studyForm.elements.modalidad.value;
-  studyStatus.textContent = `Criterios seleccionados: ${level}, modalidad ${modality}. En una versión conectada aparecerían aquí los programas disponibles.`;
-});
 
 const contactForm = document.querySelector('#contact-form');
 const contactStatus = document.querySelector('#contact-status');
