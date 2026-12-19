@@ -1,0 +1,9 @@
+.alex-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 590px;
+  overflow: hidden;
+  background: #123b2d;
+  color: #fff;
+}
