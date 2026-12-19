@@ -21,3 +21,27 @@
   object-position: center 48%;
   animation: alex-reveal 1s both;
 }
+
+.alex-hero__overlay {
+  background:
+    linear-gradient(90deg, rgba(2, 35, 25, 0.9), rgba(3, 45, 31, 0.62) 43%, rgba(3, 40, 29, 0.08)),
+    linear-gradient(0deg, #0004, transparent 45%);
+}
+
+.alex-hero__content {
+  position: relative;
+  z-index: 1;
+  padding-block: 95px;
+}
+
+.alex-hero h1 {
+  max-width: 750px;
+  margin: 0;
+  font-size: clamp(3.2rem, 7vw, 6.2rem);
+  line-height: 0.98;
+  letter-spacing: -0.065em;
+}
+
+.alex-hero h1 span {
+  color: #d1e986;
+}
