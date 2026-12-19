@@ -384,13 +384,17 @@ onBeforeUnmount(() => {
                   Mi ESPE
                 </a>
                 <a
-                  href="./biblioteca.html"
+                  href="https://biblioteca.espe.edu.ec/"
+                  target="_blank"
+                  rel="noopener"
                   class="inline-flex min-h-11 items-center justify-center rounded-xl border border-line px-3 text-center text-xs font-bold text-ink-700 transition-colors hover:border-green-700 hover:bg-green-50 hover:text-green-700"
                 >
                   Biblioteca
                 </a>
                 <a
-                  href="./alumni.html"
+                  href="https://www.espe.edu.ec/"
+                  target="_blank"
+                  rel="noopener"
                   class="inline-flex min-h-11 items-center justify-center rounded-xl border border-line px-3 text-center text-xs font-bold text-ink-700 transition-colors hover:border-green-700 hover:bg-green-50 hover:text-green-700"
                 >
                   Alumni

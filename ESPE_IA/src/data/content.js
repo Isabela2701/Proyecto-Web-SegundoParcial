@@ -372,7 +372,7 @@ export const footerGroups = [
     title: 'Enlaces externos',
     links: [
       { label: 'ESPE Innovativa', href: 'https://www.espe.edu.ec/' },
-      { label: 'Biblioteca', href: './biblioteca.html' },
+      { label: 'Biblioteca', href: 'https://biblioteca.espe.edu.ec/' },
       { label: 'Mi ESPE', href: 'https://miespe.espe.edu.ec/' },
     ],
   },
