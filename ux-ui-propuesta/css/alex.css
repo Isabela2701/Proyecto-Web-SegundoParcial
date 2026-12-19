@@ -45,3 +45,32 @@
 .alex-hero h1 span {
   color: #d1e986;
 }
+
+.alex-hero__lead {
+  max-width: 540px;
+  margin: 25px 0 30px;
+  color: #e1eae4;
+  font-size: 1.05rem;
+}
+
+.alex-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.alex-hero__caption {
+  position: absolute;
+  right: max(24px, calc((100% - 1180px) / 2));
+  bottom: 30px;
+  display: flex;
+  gap: 15px;
+  color: #fff;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.alex-hero__caption span:first-child {
+  color: #d4ed8c;
+}
