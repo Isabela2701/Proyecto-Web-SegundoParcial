@@ -50,8 +50,8 @@
 .miespe-access__lines {
   opacity: .19;
   background-image:
-    linear-gradient(115deg, transparent 0 48%, rgba(255, 255, 255, .24) 48.1% 48.25%, transparent 48.35%),
-    linear-gradient(25deg, transparent 0 61%, rgba(255, 255, 255, .2) 61.1% 61.25%, transparent 61.35%);
+    linear-gradient(115deg, transparent 0 48%, rgba(255,255,255,.24) 48.1% 48.25%, transparent 48.35%),
+    linear-gradient(25deg, transparent 0 61%, rgba(255,255,255,.2) 61.1% 61.25%, transparent 61.35%);
   background-size: 190px 150px, 240px 190px;
   mask-image: linear-gradient(to bottom, transparent, #000 28%, #000 75%, transparent);
 }
@@ -79,7 +79,7 @@
   width: min(285px, 68vw);
   max-height: 92px;
   object-fit: contain;
-  filter: drop-shadow(0 8px 22px rgba(0, 0, 0, .16));
+  filter: drop-shadow(0 8px 22px rgba(0,0,0,.16));
 }
 
 .miespe-brand span {
@@ -93,13 +93,13 @@
 .miespe-panel {
   width: 100%;
   padding: clamp(1.55rem, 4vw, 2.45rem);
-  border: 1px solid rgba(255, 255, 255, .65);
+  border: 1px solid rgba(255,255,255,.65);
   border-radius: 22px;
-  background: rgba(255, 255, 255, .97);
-  box-shadow: 0 28px 80px rgba(0, 0, 0, .27), 0 3px 12px rgba(0, 0, 0, .08);
+  background: rgba(255,255,255,.97);
+  box-shadow: 0 28px 80px rgba(0,0,0,.27), 0 3px 12px rgba(0,0,0,.08);
   color: #202823;
   backdrop-filter: blur(16px);
-  animation: miespe-panel-enter .65s cubic-bezier(.2, .75, .25, 1) both;
+  animation: miespe-panel-enter .65s cubic-bezier(.2,.75,.25,1) both;
 }
 
 .miespe-panel__eyebrow {
@@ -120,7 +120,7 @@
   height: 7px;
   border-radius: 50%;
   background: #8dbb42;
-  box-shadow: 0 0 0 4px rgba(141, 187, 66, .14);
+  box-shadow: 0 0 0 4px rgba(141,187,66,.14);
 }
 
 .miespe-panel h1 {
@@ -218,12 +218,12 @@
   border: 0;
   border-radius: 999px;
   background: linear-gradient(110deg, #087b4d, #075e3e);
-  box-shadow: 0 9px 20px rgba(0, 107, 69, .2);
+  box-shadow: 0 9px 20px rgba(0,107,69,.2);
   color: #fff;
   font-size: .98rem;
   font-weight: 750;
   text-decoration: none;
-  transition: transform .25s cubic-bezier(.2, .8, .2, 1), box-shadow .25s ease, filter .25s ease;
+  transition: transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .25s ease, filter .25s ease;
 }
 
 .miespe-submit span {
@@ -233,12 +233,12 @@
 
 .miespe-submit:hover {
   transform: translateY(-2px);
-  box-shadow: 0 13px 26px rgba(0, 107, 69, .27);
+  box-shadow: 0 13px 26px rgba(0,107,69,.27);
   filter: brightness(1.08);
 }
 
 .miespe-submit:hover span {
-  transform: translate(3px, -2px);
+  transform: translate(3px,-2px);
 }
 
 .miespe-submit:focus-visible,
@@ -285,7 +285,7 @@
 }
 
 .miespe-back {
-  color: rgba(255, 255, 255, .88);
+  color: rgba(255,255,255,.88);
   font-size: .83rem;
   font-weight: 650;
   text-decoration: none;
@@ -311,7 +311,7 @@
   right: 1rem;
   bottom: 1.2rem;
   left: 1rem;
-  color: rgba(255, 255, 255, .7);
+  color: rgba(255,255,255,.7);
   font-size: .72rem;
   letter-spacing: .04em;
   text-align: center;
@@ -323,15 +323,8 @@
 }
 
 @keyframes miespe-panel-enter {
-  from {
-    opacity: 0;
-    transform: translateY(18px) scale(.985);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
+  from { opacity: 0; transform: translateY(18px) scale(.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
 }
 
 @media (max-width: 760px) {
