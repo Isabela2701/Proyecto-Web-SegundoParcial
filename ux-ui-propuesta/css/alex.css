@@ -207,3 +207,76 @@
   color: #17382a;
   transform: rotate(45deg);
 }
+
+@media (max-width: 850px) {
+  .alex-hero {
+    min-height: 530px;
+  }
+
+  .alex-intro__grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .alex-filters {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .alex-filters label:nth-child(2) {
+    border-right: 0;
+  }
+
+  .alex-offer__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .offer-tile--featured {
+    grid-column: 1 / -1;
+    min-height: 280px;
+  }
+}
+
+/* Móvil (≤ 560px) */
+@media (max-width: 560px) {
+  .alex-hero {
+    min-height: 570px;
+  }
+
+  .alex-hero__content {
+    padding-block: 75px;
+  }
+
+  .alex-hero h1 {
+    font-size: clamp(3rem, 14vw, 4.3rem);
+  }
+
+  .alex-hero__caption {
+    left: 20px;
+    right: auto;
+  }
+
+  .alex-filters,
+  .alex-offer__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .alex-filters {
+    padding: 12px;
+  }
+
+  .alex-filters label {
+    padding: 8px;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .alex-filters button {
+    width: 100%;
+  }
+
+  .offer-tile,
+  .offer-tile--featured {
+    grid-column: auto;
+    min-height: 270px;
+  }
+}
