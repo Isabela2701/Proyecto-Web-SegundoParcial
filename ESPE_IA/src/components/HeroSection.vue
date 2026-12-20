@@ -1,5 +1,5 @@
 <script setup>
-import { MapPin, ArrowRight, Play, ChevronDown } from '@lucide/vue'
+import { MapPin, ArrowRight, BookOpen, Microscope, Users, ChevronDown } from '@lucide/vue'
 import AppPicture from './AppPicture.vue'
 import { media } from '../assets/media'
 </script>
@@ -7,7 +7,7 @@ import { media } from '../assets/media'
 <template>
   <section
     id="inicio"
-    class="relative isolate flex min-h-[clamp(480px,64vw,600px)] items-end overflow-hidden bg-green-950 md:items-center"
+    class="hero-section relative isolate flex min-h-[clamp(520px,58vw,680px)] items-end overflow-hidden bg-green-950 md:items-center"
     aria-label="Campus Matriz Sangolquí"
   >
     <div class="absolute inset-0 -z-20">
@@ -21,7 +21,7 @@ import { media } from '../assets/media'
       />
     </div>
     <div
-      class="absolute inset-0 -z-10 bg-gradient-to-r from-green-950/90 via-green-950/55 to-green-950/10"
+      class="hero-wash absolute inset-0 -z-10 bg-gradient-to-r from-green-950/90 via-green-950/48 to-green-950/5"
       aria-hidden="true"
     ></div>
     <div
@@ -30,37 +30,53 @@ import { media } from '../assets/media'
     ></div>
 
     <div class="container-page relative z-10 py-10 md:py-16">
-      <div class="hero-copy max-w-[440px] rounded-3xl bg-white p-6 shadow-2xl sm:p-8">
-        <p class="eyebrow">
+      <div class="hero-copy max-w-[560px] rounded-[1.75rem] border border-green-100 bg-white p-6 shadow-2xl sm:p-9 lg:p-10">
+        <p class="eyebrow hero-location">
           <MapPin class="h-4 w-4" aria-hidden="true" />
-          Campus Matriz
+          Universidad de las Fuerzas Armadas · Campus Matriz
         </p>
         <h1
-          class="mt-3 text-[clamp(2rem,5vw,2.6rem)] font-extrabold leading-[1.05] tracking-tight text-ink-900"
+          class="mt-4 max-w-[12ch] text-[clamp(2.55rem,5.8vw,4.2rem)] font-extrabold leading-[0.98] tracking-[-0.045em] text-ink-900"
         >
-          Matriz
-          <span class="block text-green-700">Sangolquí</span>
+          Innovación para la
+          <span class="block text-green-700">excelencia.</span>
         </h1>
-        <p class="mt-3 text-[15px] leading-relaxed text-ink-500">
-          Universidad de las Fuerzas Armadas ESPE. Formamos profesionales íntegros con excelencia
-          académica, investigación e impacto social.
+        <p class="mt-4 max-w-[48ch] text-[15px] leading-7 text-ink-500 sm:text-base">
+          Formación de calidad, investigación e impacto social para impulsar el desarrollo del país.
         </p>
+        <ul class="hero-pillars mt-5 grid grid-cols-1 gap-2 sm:grid-cols-3" aria-label="Pilares de la ESPE">
+          <li class="flex min-h-10 items-center gap-2 rounded-xl bg-green-50 px-3 text-xs font-bold text-green-800">
+            <BookOpen class="h-4 w-4 shrink-0" aria-hidden="true" />
+            Formación
+          </li>
+          <li class="flex min-h-10 items-center gap-2 rounded-xl bg-green-50 px-3 text-xs font-bold text-green-800">
+            <Microscope class="h-4 w-4 shrink-0" aria-hidden="true" />
+            Investigación
+          </li>
+          <li class="flex min-h-10 items-center gap-2 rounded-xl bg-green-50 px-3 text-xs font-bold text-green-800">
+            <Users class="h-4 w-4 shrink-0" aria-hidden="true" />
+            Comunidad
+          </li>
+        </ul>
         <div class="mt-6 flex flex-col gap-3 sm:flex-row">
           <a href="#buscador" class="btn btn-primary flex-1">
-            Explorar matriz
+            Explorar oferta académica
             <ArrowRight class="h-4 w-4" aria-hidden="true" />
           </a>
           <a
-            href="https://www.espe.edu.ec/"
-            target="_blank"
-            rel="noopener"
+            href="#academico"
             class="btn btn-outline flex-1"
           >
-            <Play class="h-4 w-4" aria-hidden="true" />
-            Tour virtual 360°
+            Conoce la ESPE
           </a>
         </div>
       </div>
+    </div>
+
+    <div class="hero-coordinate absolute bottom-7 right-[max(2rem,calc((100vw-1200px)/2))] z-10 hidden max-w-[17rem] rounded-2xl border border-white/25 bg-green-950/60 p-4 text-white shadow-xl backdrop-blur-md lg:block">
+      <p class="text-[10px] font-extrabold uppercase tracking-[0.18em] text-green-200">Campus Matriz</p>
+      <p class="mt-1 text-sm font-bold">Sangolquí · Ecuador</p>
+      <p class="mt-2 text-xs leading-relaxed text-green-50/90">Un espacio para aprender, investigar y servir.</p>
     </div>
 
     <a

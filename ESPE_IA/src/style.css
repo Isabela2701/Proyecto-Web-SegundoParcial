@@ -210,6 +210,34 @@
   }
 }
 
+/* Identidad visual de la portada y jerarquía del hero */
+.hero-copy {
+  border-left: 5px solid var(--color-green-600);
+  box-shadow: 0 28px 75px -38px rgb(0 40 25 / 0.62);
+}
+
+.hero-location {
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--color-green-100);
+  border-radius: 999px;
+  background: var(--color-green-50);
+  letter-spacing: 0.08em;
+}
+
+.hero-pillars li {
+  border: 1px solid var(--color-green-100);
+}
+
+.hero-coordinate {
+  right: max(1.25rem, calc((100vw - 75rem) / 2));
+}
+
+@media (max-width: 639px) {
+  .hero-copy {
+    border-left-width: 4px;
+  }
+}
+
 /* ===== Animaciones y revelado al hacer scroll ===== */
 .reveal {
   opacity: 0;
