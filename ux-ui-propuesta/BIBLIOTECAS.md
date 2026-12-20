@@ -2,12 +2,12 @@
 
 ## Archivos
 
-- `bibliotecas.html` contiene la portada, accesos digitales, fichas de sedes y datos de contacto.
+- `biblioteca.html` contiene la portada, accesos digitales, fichas de sedes y datos de contacto.
 - `bibliotecas.css` amplía el sistema visual de `styles.css` con la composición específica de bibliotecas.
 - `bibliotecas.js` filtra las fichas por nombre, sede, horario o servicio y anuncia el total visible.
 - `assets/biblioteca-*` son variantes AVIF y WebP de la imagen de biblioteca usada en el hero.
 
-La maqueta se abre desde `bibliotecas.html`. También está enlazada desde la barra de servicios y la tarjeta Biblioteca en `index.html`.
+La maqueta se abre desde `biblioteca.html`. También está enlazada desde la barra de servicios y la tarjeta Biblioteca en `index.html`.
 
 ## Contenido y fuentes
 
