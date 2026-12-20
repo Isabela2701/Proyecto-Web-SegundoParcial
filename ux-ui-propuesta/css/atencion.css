@@ -102,3 +102,28 @@
   color: #fff;
   font-size: 1.3rem;
 }
+
+.atencion-card__icon--gold {
+  background: rgba(235, 184, 70, 0.16);
+  color: #f3c95b;
+}
+
+.atencion-badge {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.atencion-card h2 {
+  margin: 0;
+  font-size: clamp(1.45rem, 2.2vw, 1.9rem);
+  line-height: 1.2;
+}
+
+.atencion-card p {
+  margin: 0;
+  line-height: 1.65;
+  opacity: 0.92;
+}
