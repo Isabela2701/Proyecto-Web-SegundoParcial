@@ -205,3 +205,60 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px 24px;
 }
+
+.adm-form__full {
+  grid-column: 1 / -1;
+}
+
+.adm-form label:not(.adm-check) {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.adm-form input[type="text"],
+.adm-form input[type="email"],
+.adm-form input[type="tel"],
+.adm-form select {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 14px;
+  border: 1px solid #cbd5cf;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+}
+
+.adm-checks {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 24px 0;
+}
+
+.adm-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  color: var(--green);
+  cursor: pointer;
+}
+
+.req {
+  color: #c62828;
+  font-style: normal;
+}
+
+@media (max-width: 760px) {
+  .adm-form__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .adm-step-details__body,
+  .adm-form-card {
+    padding: 22px;
+  }
+}
