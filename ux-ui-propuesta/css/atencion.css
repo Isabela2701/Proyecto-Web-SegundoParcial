@@ -44,3 +44,31 @@
 .atencion-hero h1 span {
   color: var(--lime);
 }
+
+.atencion-hero__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px;
+  background: rgba(7, 47, 38, 0.72);
+  color: #fff;
+  backdrop-filter: blur(6px);
+}
+
+.atencion-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.atencion-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 36px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
