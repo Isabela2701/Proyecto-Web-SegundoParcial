@@ -22,3 +22,25 @@
   object-fit: cover;
   object-position: center 45%;
 }
+
+.atencion-hero__overlay {
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(7, 61, 48, 0.9), rgba(0, 107, 69, 0.55) 58%, rgba(0, 0, 0, 0.12));
+}
+
+.atencion-hero__content {
+  position: relative;
+  z-index: 1;
+  padding-block: 64px;
+}
+
+.atencion-hero h1 {
+  margin: 0 0 20px;
+  font-size: clamp(2.3rem, 4.8vw, 3.8rem);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.atencion-hero h1 span {
+  color: var(--lime);
+}
