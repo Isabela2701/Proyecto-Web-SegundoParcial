@@ -55,3 +55,44 @@
   font-size: 1.08rem;
   color: #eef5f1;
 }
+
+.adm-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.adm-steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.adm-step-details {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  overflow: hidden;
+}
+
+.adm-step-details summary {
+  padding: 16px 20px;
+  background: var(--green);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+.adm-step-details summary:hover {
+  background: var(--green-deep);
+}
+
+.adm-step-details__body {
+  padding: 22px;
+}
+
+.adm-step-details__body p {
+  margin: 0 0 16px;
+  color: var(--muted);
+}
