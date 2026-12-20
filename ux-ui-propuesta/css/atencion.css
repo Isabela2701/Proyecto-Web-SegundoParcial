@@ -1,0 +1,10 @@
+.atencion-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: clamp(360px, 42vw, 500px);
+  overflow: hidden;
+  background: var(--green-dark);
+  color: #fff;
+  isolation: isolate;
+}
