@@ -66,6 +66,7 @@ onBeforeUnmount(() => {
 
   <main id="main" tabindex="-1" class="outline-none">
     <HeroSection />
+    <MetricsSection />
     <StudySearch />
     <ResearchSection />
     <AcademicSection />
@@ -73,7 +74,6 @@ onBeforeUnmount(() => {
     <NewsSection />
     <EventsSection />
     <CertificationsSection />
-    <MetricsSection />
   </main>
 
   <SiteFooter />

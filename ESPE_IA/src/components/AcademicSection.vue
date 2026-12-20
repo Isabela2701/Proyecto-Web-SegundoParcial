@@ -36,7 +36,7 @@ const collageItems = [
 
 <template>
   <section id="academico" class="bg-surface py-16 md:py-24">
-    <div class="container-page">
+    <div id="oferta" class="container-page scroll-mt-28">
       <div class="mx-auto max-w-2xl text-center" v-reveal>
         <p class="eyebrow justify-center">Oferta académica</p>
         <h2 class="mt-3 text-[clamp(1.7rem,3.4vw,2.3rem)] font-extrabold leading-tight tracking-tight">
