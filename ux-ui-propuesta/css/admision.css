@@ -134,3 +134,31 @@
   background: var(--paper);
   border: 1px solid var(--line);
 }
+
+.adm-details summary {
+  padding: 16px 22px;
+  background: var(--green);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+.adm-details summary:hover {
+  background: var(--green-deep);
+}
+
+.adm-details__body {
+  padding: 24px;
+  line-height: 1.65;
+}
+
+.adm-details__body h3 {
+  margin: 18px 0 8px;
+  font-size: 1.15rem;
+}
+
+.adm-details__body ul {
+  padding-left: 22px;
+  margin: 8px 0 16px;
+}
