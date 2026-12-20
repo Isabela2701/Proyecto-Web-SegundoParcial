@@ -72,56 +72,68 @@
         <h2 id="grado-title">Información del Proceso de Inscripción <span>Grado</span></h2>
     </div>
 
-<div class="adm-steps-list">
-    <details class="adm-step-details" open>
-        <summary>Paso 1 de 6 · Registro Nacional</summary>
-        <div class="adm-step-details__body">
+<div class="adm-steps">
+    <input type="radio" name="grado-paso" id="paso-registro" checked>
+    <input type="radio" name="grado-paso" id="paso-inscripcion">
+    <input type="radio" name="grado-paso" id="paso-evaluacion">
+    <input type="radio" name="grado-paso" id="paso-postulacion">
+    <input type="radio" name="grado-paso" id="paso-aceptacion">
+    <input type="radio" name="grado-paso" id="paso-matricula">
+
+    <div class="adm-steps__nav" role="tablist" aria-label="Etapas del proceso de grado">
+        <label for="paso-registro">Registro</label>
+        <label for="paso-inscripcion">Inscripción</label>
+        <label for="paso-evaluacion">Evaluación</label>
+        <label for="paso-postulacion">Postulación</label>
+        <label for="paso-aceptacion">Aceptación</label>
+        <label for="paso-matricula">Matrícula</label>
+    </div>
+
+    <div class="adm-steps__panels">
+        <article class="adm-step-card step-registro">
+            <span class="adm-step-card__meta">Paso 1 de 6</span>
+            <h3>Registro Nacional</h3>
             <p>Obligatorio, se realiza en la plataforma de la MINEDEC-SAES</p>
             <a class="button button--green" href="https://www.espe.edu.ec/admision/" target="_blank" rel="noopener noreferrer">Registro nacional</a>
-        </div>
-    </details>
+        </article>
 
-    <details class="adm-step-details">
-        <summary>Paso 2 de 6 · Inscripción institucional</summary>
-        <div class="adm-step-details__body">
-            <p>Completa tus datos y selecciona tu opción académica en los plazos del calendario vigente.</p>
-            <a class="button button--green" href="https://www.espe.edu.ec/admision/" target="_blank" rel="noopener noreferrer">Ver requisitos</a>
-        </div>
-    </details>
+        <article class="adm-step-card step-inscripcion">
+            <span class="adm-step-card__meta">Paso 2 de 6</span>
+            <h3>Inscripción ESPE</h3>
+            <p>Inscripción en línea en el módulo de admisiones de la Universidad de las Fuerzas Armadas – ESPE</p>
+            <a class="button button--green" href="https://www.espe.edu.ec/admision/" target="_blank" rel="noopener noreferrer">Inscripción</a>
+        </article>
 
-    <details class="adm-step-details">
-        <summary>Paso 3 de 6 · Evaluación</summary>
-        <div class="adm-step-details__body">
+        <article class="adm-step-card step-evaluacion">
+            <span class="adm-step-card__meta">Paso 3 de 6</span>
+            <h3>Evaluación</h3>
             <p>Rinde las pruebas o validaciones establecidas según el cronograma oficial de admisión.</p>
             <a class="button button--green" href="https://www.espe.edu.ec/admision/" target="_blank" rel="noopener noreferrer">Consultar cronograma</a>
-        </div>
-    </details>
+        </article>
 
-    <details class="adm-step-details">
-        <summary>Paso 4 de 6 · Postulación</summary>
-        <div class="adm-step-details__body">
+        <article class="adm-step-card step-postulacion">
+            <span class="adm-step-card__meta">Paso 4 de 6</span>
+            <h3>Postulación</h3>
             <p>Registra tu orden de preferencia de carreras y sedes habilitadas.</p>
             <a class="button button--green" href="https://www.espe.edu.ec/admision/" target="_blank" rel="noopener noreferrer">Guía de postulación</a>
-        </div>
-    </details>
+        </article>
 
-    <details class="adm-step-details">
-        <summary>Paso 5 de 6 · Aceptación</summary>
-        <div class="adm-step-details__body">
+        <article class="adm-step-card step-aceptacion">
+            <span class="adm-step-card__meta">Paso 5 de 6</span>
+            <h3>Aceptación</h3>
             <p>Acepta el cupo asignado dentro de la ventana publicada por la institución.</p>
             <a class="button button--green" href="https://www.espe.edu.ec/admision/" target="_blank" rel="noopener noreferrer">Verificar resultados</a>
-        </div>
-    </details>
+        </article>
 
-    <details class="adm-step-details">
-        <summary>Paso 6 de 6 · Matrícula</summary>
-        <div class="adm-step-details__body">
+        <article class="adm-step-card step-matricula">
+            <span class="adm-step-card__meta">Paso 6 de 6</span>
+            <h3>Matrícula</h3>
             <p>Formaliza tu matrícula e inscríbete en el curso de nivelación correspondiente.</p>
             <a class="button button--green" href="https://www.espe.edu.ec/admision/" target="_blank" rel="noopener noreferrer">Información de matrícula</a>
-        </div>
-    </details>
-</div>
+        </article>
     </div>
+</div>
+
 </section>
 
 <section class="section section--soft" id="nivelacion" aria-labelledby="nivelacion-title">

@@ -62,40 +62,87 @@
   gap: 12px;
 }
 
-.adm-steps-list {
+.adm-steps {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 20px;
 }
 
-.adm-step-details {
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  background: var(--paper);
-  overflow: hidden;
+.adm-steps > input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
 }
 
-.adm-step-details summary {
-  padding: 16px 20px;
+.adm-steps__nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.adm-steps__nav label {
+  padding: 12px 18px;
+  border-radius: 6px;
   background: var(--green);
   color: #fff;
   font-weight: 700;
   cursor: pointer;
-  list-style: none;
 }
 
-.adm-step-details summary:hover {
+.adm-steps__nav label:hover {
   background: var(--green-deep);
 }
 
-.adm-step-details__body {
-  padding: 22px;
+.adm-steps__panels {
+  position: relative;
 }
 
-.adm-step-details__body p {
-  margin: 0 0 16px;
+.adm-step-card {
+  display: none;
+  padding: 32px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--paper);
+  box-shadow: var(--shadow);
+}
+
+.adm-step-card__meta {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.adm-step-card h3 {
+  margin: 0 0 10px;
+  font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+}
+
+.adm-step-card p {
+  margin: 0 0 20px;
   color: var(--muted);
 }
+
+#paso-registro:checked ~ .adm-steps__nav label[for="paso-registro"],
+#paso-inscripcion:checked ~ .adm-steps__nav label[for="paso-inscripcion"],
+#paso-evaluacion:checked ~ .adm-steps__nav label[for="paso-evaluacion"],
+#paso-postulacion:checked ~ .adm-steps__nav label[for="paso-postulacion"],
+#paso-aceptacion:checked ~ .adm-steps__nav label[for="paso-aceptacion"],
+#paso-matricula:checked ~ .adm-steps__nav label[for="paso-matricula"] {
+  background: var(--lime);
+  color: var(--green-dark);
+}
+
+#paso-registro:checked ~ .adm-steps__panels .step-registro,
+#paso-inscripcion:checked ~ .adm-steps__panels .step-inscripcion,
+#paso-evaluacion:checked ~ .adm-steps__panels .step-evaluacion,
+#paso-postulacion:checked ~ .adm-steps__panels .step-postulacion,
+#paso-aceptacion:checked ~ .adm-steps__panels .step-aceptacion,
+#paso-matricula:checked ~ .adm-steps__panels .step-matricula {
+  display: block;
+}
+
 
 .adm-nivelacion__head {
   display: flex;
@@ -136,6 +183,9 @@
 }
 
 .adm-details summary {
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between; 
   padding: 16px 22px;
   background: var(--green);
   color: #fff;
@@ -148,9 +198,10 @@
   background: var(--green-deep);
 }
 
-.adm-details__body {
-  padding: 24px;
-  line-height: 1.65;
+.adm-details summary::after {
+  content: "+";
+  font-size: 1.25rem;
+  line-height: 1;
 }
 
 .adm-details__body h3 {
