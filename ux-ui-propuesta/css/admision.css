@@ -27,3 +27,31 @@
   object-fit: cover;
   object-position: center 45%;
 }
+
+.adm-hero__overlay {
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(7, 61, 48, 0.9), rgba(0, 107, 69, 0.55) 58%, rgba(0, 0, 0, 0.12));
+}
+
+.adm-hero__content {
+  position: relative;
+  z-index: 1;
+  padding-block: 64px;
+}
+
+.adm-hero h1 {
+  margin: 0 0 14px;
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  line-height: 1.04;
+}
+
+.adm-hero h1 span {
+  color: var(--lime);
+}
+
+.adm-hero__lead {
+  max-width: 560px;
+  margin: 0 0 24px;
+  font-size: 1.08rem;
+  color: #eef5f1;
+}
