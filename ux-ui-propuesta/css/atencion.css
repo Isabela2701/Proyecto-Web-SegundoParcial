@@ -72,3 +72,33 @@
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
+
+.atencion-card--buzon {
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+
+.atencion-card--denuncias {
+  background: #0a1f36;
+  color: #fff;
+  border-top: 4px solid #ebb846;
+}
+
+.atencion-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.atencion-card__icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: var(--green);
+  color: #fff;
+  font-size: 1.3rem;
+}
