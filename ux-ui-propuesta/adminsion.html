@@ -1,329 +1,271 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Admisión ESPE: procesos de inscripción de Grado, Nivelación y Maestrías / Doctorados.">
-    <meta name="theme-color" content="#006b45">
-    <title>Admisión ESPE | Universidad de las Fuerzas Armadas</title>
-    <link rel="icon" href="images/Icono_ESPE.png">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/alex.css">
-    <link rel="stylesheet" href="css/isabela.css">
-    <link rel="stylesheet" href="css/edmir.css">
-    <link rel="stylesheet" href="css/admision.css">
-    <link rel="stylesheet" href="visual-refresh.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admisión | Universidad de las Fuerzas Armadas ESPE</title>
+  <link rel="icon" href="images/Icono_ESPE.png">
+  <link rel="stylesheet" href="css/style.css">
 </head>
+<body>
 
-<body class="admision-page">
-    <div class="utility-bar">
-        <div class="container utility-bar__inner">
-            <div class="utility-links">
-                <a href="atencion.html">Atención, quejas y denuncias</a>
-                <a href="admision.html" aria-current="page">Admisión</a>
-                <a href="biblioteca.html">Biblioteca</a>
-                <a href="mi-espe.html">Mi ESPE</a>
-                <a href="alumni.html">Alumni</a>
-                <a href="medios.html">Medios</a>
-            </div>
-            <a class="utility-cta" href="#posgrado-registro">Postula ahora <span aria-hidden="true">↗</span></a>
-        </div>
-    </div>
-    
-<header class="site-header">
-<div class="container site-header__inner">
-    <a class="brand" href="index.html" aria-label="ESPE, página de inicio">
-        <img src="images/logo-espe-captura.png" alt="Universidad de las Fuerzas Armadas ESPE">
-    </a>
-    <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Abrir menú">
-      <label class="nav-toggle-label" for="nav-toggle"><span></span><span></span><span></span></label>
-       <nav class="main-nav" aria-label="Navegación principal">
-        <a href="index.html#universidad">La Universidad</a>
-        <a href="index.html#oferta">Oferta Académica</a>
-        <a href="index.html#investigacion">Investigación e Innovación</a>
-        <a href="index.html#vinculacion">Vinculación</a>
-        <a href="mi-espe.html">Vida Universitaria</a>
-        <a href="atencion.html">Transparencia y Normativa</a>
-        <a href="#contactos">Contactos</a>
+  <header class="cabecera">
+    <div class="contenedor cabecera-contenido">
+      <a href="index.html">
+        <img src="images/logo-espe-captura.png" alt="Logo de la ESPE" class="logo">
+      </a>
+      <input type="checkbox" id="menu" class="menu-check">
+      <label for="menu" class="menu-boton">☰ Menú</label>
+      <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="index.html#oferta">Oferta académica</a>
+        <a href="index.html#investigacion">Investigación</a>
+        <a href="adminsion.html" class="activo">Admisión</a>
+        <a href="biblioteca.html">Biblioteca</a>
+        <a href="alumni.html">Alumni</a>
+        <a href="medios.html">Medios</a>
+        <a href="mi-espe.html">Mi ESPE</a>
       </nav>
-</div>
-</header>
+    </div>
+  </header>
 
-<main id="contenido">
-    <section class="adm-hero">
-      <img src="images/canchas2.png" alt="Vista aérea de las instalaciones deportivas y campus ESPE"
-        class="adm-hero__image">
-      <div class="adm-hero__overlay"></div>
-      <div class="container adm-hero__content">
-        <p class="eyebrow eyebrow--light">Yo soy ESPE</p>
-        <h1>Admisión <span>ESPE</span></h1>
-        <p class="adm-hero__lead">Descubre nuestras carreras y prepárate para el éxito profesional.</p>
-        <div class="adm-hero__actions">
-          <a class="button button--green" href="#proceso-grado">Proceso Grado</a>
-          <a class="button button--glass" href="#posgrado-registro">Proceso Maestrías / Doctorados</a>
+  <main>
+
+    <section class="hero hero-admision">
+      <div class="contenedor">
+        <div class="hero-texto">
+          <p>Yo soy ESPE</p>
+          <h1>Admisión ESPE</h1>
+          <p>Descubre nuestras carreras y prepárate para tu futuro profesional.</p>
+          <div class="hero-botones">
+            <a href="#proceso-grado" class="boton boton-blanco">Proceso de grado</a>
+            <a href="#posgrado-registro" class="boton boton-verde">Maestrías y doctorados</a>
+          </div>
         </div>
       </div>
     </section>
 
-<section class="section" id="proceso-grado" aria-labelledby="grado-title">
-    <div class="container">
-        <div class="section-heading section-heading--center">
-        <p class="eyebrow">Liderazgo académico al servicio del país</p>
-        <h2 id="grado-title">Información del Proceso de Inscripción <span>Grado</span></h2>
-    </div>
+    <section class="seccion" id="proceso-grado">
+      <div class="contenedor">
+        <h2 class="titulo-seccion">Proceso de inscripción de grado</h2>
+        <p class="texto-intro">Estos son los seis pasos para ingresar a una carrera de grado en la ESPE.</p>
 
-<div class="adm-steps">
-    <input type="radio" name="grado-paso" id="paso-registro" checked>
-    <input type="radio" name="grado-paso" id="paso-inscripcion">
-    <input type="radio" name="grado-paso" id="paso-evaluacion">
-    <input type="radio" name="grado-paso" id="paso-postulacion">
-    <input type="radio" name="grado-paso" id="paso-aceptacion">
-    <input type="radio" name="grado-paso" id="paso-matricula">
-
-    <div class="adm-steps__nav" role="tablist" aria-label="Etapas del proceso de grado">
-        <label for="paso-registro">Registro</label>
-        <label for="paso-inscripcion">Inscripción</label>
-        <label for="paso-evaluacion">Evaluación</label>
-        <label for="paso-postulacion">Postulación</label>
-        <label for="paso-aceptacion">Aceptación</label>
-        <label for="paso-matricula">Matrícula</label>
-    </div>
-
-    <div class="adm-steps__panels">
-        <article class="adm-step-card step-registro">
-            <span class="adm-step-card__meta">Paso 1 de 6</span>
+        <div class="grid-3">
+          <article class="tarjeta">
+            <span class="etiqueta">Paso 1 de 6</span>
             <h3>Registro Nacional</h3>
-            <p>Obligatorio, se realiza en la plataforma de la MINEDEC-SAES</p>
-            <a class="button button--green" href="https://www.espe.edu.ec/admision/" target="_blank" rel="noopener noreferrer">Registro nacional</a>
-        </article>
+            <p>Es obligatorio y se realiza en la plataforma de la MINEDEC-SAES.</p>
+            <a href="https://www.espe.edu.ec/admision/" target="_blank" class="enlace">Registro nacional</a>
+          </article>
 
-        <article class="adm-step-card step-inscripcion">
-            <span class="adm-step-card__meta">Paso 2 de 6</span>
+          <article class="tarjeta">
+            <span class="etiqueta">Paso 2 de 6</span>
             <h3>Inscripción ESPE</h3>
-            <p>Inscripción en línea en el módulo de admisiones de la Universidad de las Fuerzas Armadas – ESPE</p>
-            <a class="button button--green" href="https://www.espe.edu.ec/admision/" target="_blank" rel="noopener noreferrer">Inscripción</a>
-        </article>
+            <p>Inscripción en línea en el módulo de admisiones de la Universidad de las Fuerzas Armadas ESPE.</p>
+            <a href="https://www.espe.edu.ec/admision/" target="_blank" class="enlace">Inscripción</a>
+          </article>
 
-        <article class="adm-step-card step-evaluacion">
-            <span class="adm-step-card__meta">Paso 3 de 6</span>
+          <article class="tarjeta">
+            <span class="etiqueta">Paso 3 de 6</span>
             <h3>Evaluación</h3>
             <p>Rinde las pruebas o validaciones establecidas según el cronograma oficial de admisión.</p>
-            <a class="button button--green" href="https://www.espe.edu.ec/admision/" target="_blank" rel="noopener noreferrer">Consultar cronograma</a>
-        </article>
+            <a href="https://www.espe.edu.ec/admision/" target="_blank" class="enlace">Consultar cronograma</a>
+          </article>
 
-        <article class="adm-step-card step-postulacion">
-            <span class="adm-step-card__meta">Paso 4 de 6</span>
+          <article class="tarjeta">
+            <span class="etiqueta">Paso 4 de 6</span>
             <h3>Postulación</h3>
             <p>Registra tu orden de preferencia de carreras y sedes habilitadas.</p>
-            <a class="button button--green" href="https://www.espe.edu.ec/admision/" target="_blank" rel="noopener noreferrer">Guía de postulación</a>
-        </article>
+            <a href="https://www.espe.edu.ec/admision/" target="_blank" class="enlace">Guía de postulación</a>
+          </article>
 
-        <article class="adm-step-card step-aceptacion">
-            <span class="adm-step-card__meta">Paso 5 de 6</span>
+          <article class="tarjeta">
+            <span class="etiqueta">Paso 5 de 6</span>
             <h3>Aceptación</h3>
             <p>Acepta el cupo asignado dentro de la ventana publicada por la institución.</p>
-            <a class="button button--green" href="https://www.espe.edu.ec/admision/" target="_blank" rel="noopener noreferrer">Verificar resultados</a>
-        </article>
+            <a href="https://www.espe.edu.ec/admision/" target="_blank" class="enlace">Verificar resultados</a>
+          </article>
 
-        <article class="adm-step-card step-matricula">
-            <span class="adm-step-card__meta">Paso 6 de 6</span>
+          <article class="tarjeta">
+            <span class="etiqueta">Paso 6 de 6</span>
             <h3>Matrícula</h3>
             <p>Formaliza tu matrícula e inscríbete en el curso de nivelación correspondiente.</p>
-            <a class="button button--green" href="https://www.espe.edu.ec/admision/" target="_blank" rel="noopener noreferrer">Información de matrícula</a>
-        </article>
-    </div>
-</div>
-</section>
-
-<section class="section section--soft" id="nivelacion" aria-labelledby="nivelacion-title">
-      <div class="container adm-nivelacion">
-        <div class="adm-nivelacion__head">
-          <h2 id="nivelacion-title">Nivelación</h2>
-          <a class="button button--green" href="https://www.espe.edu.ec/admision/" target="_blank" rel="noopener noreferrer">Listado de aspirantes promovidos a primer nivel de carrera al periodo SI-2026</a>
+            <a href="https://www.espe.edu.ec/admision/" target="_blank" class="enlace">Información de matrícula</a>
+          </article>
         </div>
-
-<p>El curso de nivelación es obligatorio para todos los aspirantes que han aceptado un cupo en la Universidad de Fuerzas Armadas ESPE (UFA ESPE). Este curso tiene como objetivo preparar a los estudiantes para los desafíos académicos de su carrera y garantizar una transición exitosa a la vida universitaria.</p>
-<p>El curso de nivelación se realiza en dos modalidades: presencial y en línea. La modalidad de nivelación asignada a cada estudiante dependerá de la modalidad de su carrera en la que aceptó el cupo: </p>
-
-<ol class="adm-modalidades">
-    <li><strong>Modalidad Presencial:</strong> Para aquellos estudiantes cuyas carreras se imparten en modalidad presencial, el curso de nivelación se llevará a cabo en el campus correspondiente de la UFA ESPE.</li>
-    <li><strong>Modalidad en Línea:</strong> Para los estudiantes de carreras que se imparten en modalidad en línea, el curso de nivelación se realizará a través de nuestras plataformas virtuales, permitiendo flexibilidad y acceso remoto a los materiales y actividades.</li>
-</ol>
-
-<p>Es importante que todos los aspirantes verifiquen la modalidad de su carrera y se inscriban en el curso de nivelación correspondiente. Las fechas y detalles específicos sobre el inicio del curso en cada periodo académico se comunican oportunamente a través de los canales oficiales de la UFA ESPE y a los correos personales de cada aspirante.</p>
-
-<div class="adm-accordions">
-    <details class="adm-details" open>
-        <summary>Retiro Voluntario de Forma Temporal o Definitiva</summary>
-        <div class="adm-details__body">
-            <p>Las y los aspirantes podrán solicitar su retiro voluntario de forma parcial o definitiva del curso de nivelación de carrera:</p>
-              <h3>Retiro Voluntario de Forma Temporal</h3>
-              <p>Hasta la fecha de finalización o cierre del período académico en el que se encuentra cursando la nivelación de carrera, adjuntando la documentación de respaldo aplicable a los casos detallados a continuación:</p>
-
-<ul>
-    <li>Por enfermedades graves o catastróficas debidamente certificadas por la Autoridad Rectora del Sistema Nacional de Salud Pública.</li>
-    <li>Los aspirantes dependientes de servidores de la fuerza pública, cuyo domicilio haya sido trasladado en virtud de su situación laboral.</li>
-    <li>Por desastres naturales o circunstancias de fuerza mayor o caso fortuito que impidan continuar con su asistencia regular, de conformidad con lo establecido en el Código Civil.</li>
-</ul>
-
-<p>En el caso de que a la o el aspirante que se encuentra cursando nivelación de carrera se le imposibilite la presentación de la solicitud de retiro temporal de manera personal, ésta podrá ser presentada y tramitada por una persona que el delegue para que le represente.</p>
-<p>Cuando la solicitud de retiro voluntario temporal se origine por circunstancias de caso fortuito o fuerza mayor, no se contabilizará la aplicación de lo establecido para segundas matrículas, en el artículo del presente reglamento relacionado a la gratuidad.</p>
-<p>Los aspirantes de nivelación de carrera deberán hacer efectiva su matrícula hasta dos (2) períodos académicos subsiguientes al retiro voluntario temporal y excepcionalmente hasta tres (3) períodos académicos únicamente para casos justificados de enfermedades catastróficas, debidamente certificados por el órgano rector del Sistema Nacional de Salud Pública.</p>
-
-<h3>Retiro Voluntario de Forma Definitiva</h3>
-<p>Presentando la solicitud correspondiente hasta la fecha de finalización o cierre del período académico en el que se encuentra cursando la nivelación de carrera.</p>
-<p>La Universidad, deberá reportar en un informe general a la SENESCYT, los casos de retiro voluntario parcial de la nivelación de carrera en un plazo no mayor a treinta (30) días, contados a partir de la presentación de la solicitud de retiro, los mismos que podrán ser prorrogados a petición de la Universidad hasta por un plazo similar.</p>
-<p>En la normativa interna vigente creada para el efecto se deberá establecer el procedimiento, así como los responsables para tramitar, registrar y reportar todos los casos de retiro voluntario.</p>
-    </div>
-</details>
-
-<details class="adm-details">
-    <summary>Anulación de Matrícula</summary>
-        <div class="adm-details__body">
-        <p>Consulta los plazos y requisitos vigentes para solicitar la anulación de matrícula en los canales oficiales de la ESPE.</p>
-        </div>
-</details>
-
-<details class="adm-details">
-    <summary>Gratuidad</summary>
-    <div class="adm-details__body">
-    <p>Revisa las condiciones normativas aplicables a la gratuidad y segundas matrículas conforme a la regulación vigente.</p>
-    </div>
-</details>
-
-<details class="adm-details">
-    <summary>Eliminación de matrícula</summary>
-    <div class="adm-details__body">
-    <p>Verifica el procedimiento institucional para trámites de eliminación de matrícula dentro del periodo establecido.</p>
-    </div>
-</details>
-
-<details class="adm-details">
-    <summary>Aprobación del Curso de Nivelación (Admitidos y No Admitidos)</summary>
-    <div class="adm-details__body">
-    <p>Los criterios de aprobación y promoción a primer nivel se publican por los medios oficiales de Admisión ESPE.</p>
-    </div>
-</details>
-    </div>
-    </div>
-</section>
-
-<section class="section" id="posgrado-registro" aria-labelledby="posgrado-title">
-    <div class="container">
-    <div class="section-heading section-heading--center">
-    <p class="eyebrow">Liderazgo académico al servicio del país</p>
-    <h2 id="posgrado-title">Información del Proceso de Inscripción <span>Maestrías / Doctorados</span></h2>
-    </div>
-
-<div class="adm-posgrado-tabs">
-    <button type="button" class="button button--green">Registro</button>
-    <a class="button button--outline" href="https://www.espe.edu.ec/admision/" target="_blank" rel="noopener noreferrer">Requisitos</a>
-    <a class="button button--outline" href="https://www.espe.edu.ec/admision/" target="_blank" rel="noopener noreferrer">Formas de Pago</a>
-    </div>
-
-<div class="adm-form-card">
-    <span class="adm-step-card__meta">Paso 1 de 3</span>
-    <h3>Regístrate para recibir información</h3>
-    <p class="adm-terms-title"><strong>Términos y Condiciones:</strong></p>
-    <ul class="adm-terms-list">
-        <li>La información proporcionada para el presente registro se considera como válida y corresponden a los datos personales y de identificación de la persona que los ha ingresado a través del sistema correspondiente.</li>
-        <li>La Universidad se reserva el uso de la información para efectos del programa promocionado.</li>
-    </ul>
-
-<form class="adm-form" action="#" method="post">
-    <div class="adm-form__grid">
-        <label for="adm-apellidos">
-            <span>Apellidos</span>
-            <input id="adm-apellidos" name="apellidos" type="text" required>
-        </label>
-
-<label for="adm-nombres">
-    <span>Nombres</span>
-        <input id="adm-nombres" name="nombres" type="text" required>
-</label>
-<label for="adm-correo">
-    <span>Correo electrónico <em class="req">*</em></span>
-        <input id="adm-correo" name="correo" type="email" required>
-</label>
-<label for="adm-cedula">
-    <span>Cédula de Identidad</span>
-        <input id="adm-cedula" name="cedula" type="text">
-</label>
-<label for="adm-pais">
-    <span>País</span>
-        <select id="adm-pais" name="pais">
-        <option value="Ecuador" selected>Ecuador</option>
-        <option value="Colombia">Colombia</option>
-        <option value="Perú">Perú</option>
-        <option value="Otro">Otro</option>
-        </select>
-</label>
-
-<label for="adm-celular">
-    <span>Celular <em class="req">*</em></span>
-        <input id="adm-celular" name="celular" type="tel" required>
-</label>
-<label for="adm-ciudad">
-    <span>Ciudad</span>
-        <input id="adm-ciudad" name="ciudad" type="text">
-</label>
-<label for="adm-direccion">
-    <span>Dirección</span>
-        <input id="adm-direccion" name="direccion" type="text">
-</label>
-<label class="adm-form__full" for="adm-programa">
-    <span>Programas <em class="req">*</em></span>
-        <select id="adm-programa" name="programa" required>
-        <option value="">Selecciona un programa de interés</option>
-        <option value="maestria">Maestría</option>
-        <option value="doctorado">Doctorado</option>
-        </select>
-</label>
-</div>
-
-<div class="adm-checks">
-    <label class="adm-check">
-        <input type="checkbox" name="terminos" required>
-<span>Términos y Condiciones <em class="req">*</em> — He leído y acepto los Términos y Condiciones</span>
-    </label>
-    <label class="adm-check">
-        <input type="checkbox" name="consentimiento" required>
-            <span>Consentimiento <em class="req">*</em> — Doy consentimiento que se almacene los datos</span>
-    </label>
-</div>
-
-<button class="button button--green" type="submit">Registrar</button>
-    </form>
-    </div>
-    </div>
+      </div>
     </section>
-</main>
 
-<footer class="site-footer" id="contactos">
-        <div class="container site-footer__main">
-            <div class="footer-brand"><img src="images/logo-espe.png" alt="ESPE">
-                <p>Innovación para la excelencia.</p>
-            </div>
-            <div>
-                <h2>Universidad</h2><a href="https://www.espe.edu.ec/admision/">Admisión</a><a href="https://www.espe.edu.ec/atencion-quejas-y-denuncias/">Atención a la
-                    comunidad</a><a href="alumni.html">Alumni</a>
-            </div>
-            <div>
-                <h2>Servicios</h2><a href="https://loginprod.espe.edu.ec/authenticationendpoint/login.do"
-                    target="_blank" rel="noopener noreferrer">Mi ESPE ↗</a><a href="biblioteca.html">Biblioteca</a><a
-                    href="medios.html">Medios ESPE</a>
-            </div>
-            <div>
-                <h2>Oferta académica</h2><a href="https://www.espe.edu.ec/admision/">Grado</a><a href="https://www.espe.edu.ec/admision/">Posgrado</a><a
-                    href="https://www.espe.edu.ec/admision/">Educación continua</a>
-            </div>
-            <div>
-                <h2>Portal institucional</h2><a href="https://www.espe.edu.ec/" target="_blank"
-                    rel="noopener noreferrer">espe.edu.ec ↗</a>
-            </div>
+    <section class="seccion seccion-gris" id="nivelacion">
+      <div class="contenedor">
+        <h2 class="titulo-seccion">Nivelación</h2>
+        <p class="texto-intro">El curso de nivelación es obligatorio para todos los aspirantes que han aceptado un cupo en la Universidad de las Fuerzas Armadas ESPE. Su objetivo es preparar a los estudiantes para los desafíos académicos de su carrera y facilitar la transición a la vida universitaria.</p>
+        <p class="texto-intro">El curso se realiza en dos modalidades:</p>
+
+        <ul>
+          <li><strong>Modalidad presencial:</strong> para estudiantes de carreras presenciales. El curso se lleva a cabo en el campus correspondiente de la ESPE.</li>
+          <li><strong>Modalidad en línea:</strong> para estudiantes de carreras en línea. El curso se realiza a través de las plataformas virtuales.</li>
+        </ul>
+
+        <br>
+        <p>Verifica la modalidad de tu carrera e inscríbete en el curso de nivelación correspondiente. Las fechas de inicio se comunican por los canales oficiales de la ESPE y por correo electrónico.</p>
+
+        <br>
+        <a href="https://www.espe.edu.ec/admision/" target="_blank" class="boton boton-verde">Listado de aspirantes promovidos · SI-2026</a>
+
+        <br><br>
+
+        <details open>
+          <summary>Retiro voluntario de forma temporal o definitiva</summary>
+          <p>Los aspirantes pueden solicitar su retiro voluntario de forma parcial o definitiva del curso de nivelación.</p>
+
+          <h3>Retiro voluntario de forma temporal</h3>
+          <p>Se puede solicitar hasta la fecha de finalización del período académico, adjuntando la documentación de respaldo, en los siguientes casos:</p>
+          <ul>
+            <li>Por enfermedades graves o catastróficas certificadas por la Autoridad Sanitaria Nacional.</li>
+            <li>Por traslado de domicilio de aspirantes dependientes de servidores de la fuerza pública.</li>
+            <li>Por desastres naturales o circunstancias de fuerza mayor o caso fortuito.</li>
+          </ul>
+          <p>Si el aspirante no puede presentar la solicitud de forma personal, puede hacerlo una persona delegada.</p>
+          <p>Cuando el retiro temporal se origine por caso fortuito o fuerza mayor, no se contabiliza para las segundas matrículas.</p>
+          <p>Los aspirantes deberán hacer efectiva su matrícula hasta dos períodos académicos subsiguientes al retiro temporal (excepcionalmente hasta tres, en casos justificados de enfermedades catastróficas).</p>
+
+          <h3>Retiro voluntario de forma definitiva</h3>
+          <p>Se presenta la solicitud correspondiente hasta la fecha de finalización del período académico en el que se cursa la nivelación.</p>
+          <p>La Universidad reporta a la SENESCYT los casos de retiro voluntario en un plazo no mayor a treinta días, contados desde la presentación de la solicitud.</p>
+        </details>
+
+        <details>
+          <summary>Anulación de matrícula</summary>
+          <p>Consulta los plazos y requisitos vigentes para solicitar la anulación de matrícula en los canales oficiales de la ESPE.</p>
+        </details>
+
+        <details>
+          <summary>Gratuidad</summary>
+          <p>Revisa las condiciones normativas aplicables a la gratuidad y segundas matrículas conforme a la regulación vigente.</p>
+        </details>
+
+        <details>
+          <summary>Eliminación de matrícula</summary>
+          <p>Verifica el procedimiento institucional para trámites de eliminación de matrícula dentro del período establecido.</p>
+        </details>
+
+        <details>
+          <summary>Aprobación del curso de nivelación (admitidos y no admitidos)</summary>
+          <p>Los criterios de aprobación y promoción a primer nivel se publican por los medios oficiales de Admisión ESPE.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="seccion" id="posgrado-registro">
+      <div class="contenedor">
+        <h2 class="titulo-seccion">Proceso de inscripción de maestrías y doctorados</h2>
+        <p class="texto-intro">Completa el formulario para recibir información sobre el programa de tu interés. También puedes revisar los requisitos y las formas de pago en la página oficial de admisión.</p>
+
+        <div>
+          <a href="https://www.espe.edu.ec/admision/" target="_blank" class="boton boton-borde">Requisitos</a>
+          <a href="https://www.espe.edu.ec/admision/" target="_blank" class="boton boton-borde">Formas de pago</a>
         </div>
-        <div class="container site-footer__bottom"><span>© Universidad de las Fuerzas Armadas ESPE.</span><span>Proyecto
-                académico de rediseño web.</span></div>
-</footer>
+
+        <br>
+
+        <form action="#" method="post" class="formulario">
+          <h3>Regístrate para recibir información</h3>
+          <p class="texto-intro"><strong>Términos y condiciones:</strong> la información proporcionada se considera válida y corresponde a los datos personales de quien los ingresa. La Universidad se reserva el uso de la información para los fines del programa promocionado.</p>
+
+          <div class="fila">
+            <label>Apellidos
+              <input type="text" name="apellidos" required>
+            </label>
+            <label>Nombres
+              <input type="text" name="nombres" required>
+            </label>
+          </div>
+
+          <div class="fila">
+            <label>Correo electrónico *
+              <input type="email" name="correo" required>
+            </label>
+            <label>Cédula de Identidad
+              <input type="text" name="cedula">
+            </label>
+          </div>
+
+          <div class="fila">
+            <label>País
+              <select name="pais">
+                <option value="Ecuador">Ecuador</option>
+                <option value="Colombia">Colombia</option>
+                <option value="Perú">Perú</option>
+                <option value="Otro">Otro</option>
+              </select>
+            </label>
+            <label>Celular *
+              <input type="tel" name="celular" required>
+            </label>
+          </div>
+
+          <div class="fila">
+            <label>Ciudad
+              <input type="text" name="ciudad">
+            </label>
+            <label>Dirección
+              <input type="text" name="direccion">
+            </label>
+          </div>
+
+          <label>Programa de interés *
+            <select name="programa" required>
+              <option value="">Selecciona un programa</option>
+              <option value="maestria">Maestría</option>
+              <option value="doctorado">Doctorado</option>
+            </select>
+          </label>
+
+          <label class="casilla">
+            <input type="checkbox" name="terminos" required>
+            <span>Acepto los términos y condiciones *</span>
+          </label>
+
+          <label class="casilla">
+            <input type="checkbox" name="consentimiento" required>
+            <span>Doy mi consentimiento para que se almacenen mis datos *</span>
+          </label>
+
+          <br>
+          <button type="submit" class="boton boton-verde">Registrar</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie" id="contactos">
+    <div class="contenedor pie-contenido">
+      <div>
+        <img src="images/logo-espe.png" alt="Logo de la ESPE" class="logo-pie">
+        <p>Innovación para la excelencia.</p>
+      </div>
+      <div>
+        <h3>Universidad</h3>
+        <a href="adminsion.html">Admisión</a>
+        <a href="Atencion.html">Atención a la comunidad</a>
+        <a href="alumni.html">Alumni</a>
+      </div>
+      <div>
+        <h3>Servicios</h3>
+        <a href="mi-espe.html">Mi ESPE</a>
+        <a href="biblioteca.html">Biblioteca</a>
+        <a href="medios.html">Medios</a>
+      </div>
+      <div>
+        <h3>Portal institucional</h3>
+        <a href="https://www.espe.edu.ec/" target="_blank">espe.edu.ec</a>
+        <p>Sangolquí, Ecuador</p>
+      </div>
+    </div>
+    <p class="creditos">© Universidad de las Fuerzas Armadas ESPE - Proyecto académico</p>
+  </footer>
+
 </body>
 </html>
