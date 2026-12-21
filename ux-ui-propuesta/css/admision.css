@@ -68,7 +68,7 @@
   gap: 20px;
 }
 
-.adm-steps > input[type="radio"] {
+.adm-steps>input[type="radio"] {
   position: absolute;
   opacity: 0;
   pointer-events: none;
@@ -124,22 +124,22 @@
   color: var(--muted);
 }
 
-#paso-registro:checked ~ .adm-steps__nav label[for="paso-registro"],
-#paso-inscripcion:checked ~ .adm-steps__nav label[for="paso-inscripcion"],
-#paso-evaluacion:checked ~ .adm-steps__nav label[for="paso-evaluacion"],
-#paso-postulacion:checked ~ .adm-steps__nav label[for="paso-postulacion"],
-#paso-aceptacion:checked ~ .adm-steps__nav label[for="paso-aceptacion"],
-#paso-matricula:checked ~ .adm-steps__nav label[for="paso-matricula"] {
+#paso-registro:checked~.adm-steps__nav label[for="paso-registro"],
+#paso-inscripcion:checked~.adm-steps__nav label[for="paso-inscripcion"],
+#paso-evaluacion:checked~.adm-steps__nav label[for="paso-evaluacion"],
+#paso-postulacion:checked~.adm-steps__nav label[for="paso-postulacion"],
+#paso-aceptacion:checked~.adm-steps__nav label[for="paso-aceptacion"],
+#paso-matricula:checked~.adm-steps__nav label[for="paso-matricula"] {
   background: var(--lime);
   color: var(--green-dark);
 }
 
-#paso-registro:checked ~ .adm-steps__panels .step-registro,
-#paso-inscripcion:checked ~ .adm-steps__panels .step-inscripcion,
-#paso-evaluacion:checked ~ .adm-steps__panels .step-evaluacion,
-#paso-postulacion:checked ~ .adm-steps__panels .step-postulacion,
-#paso-aceptacion:checked ~ .adm-steps__panels .step-aceptacion,
-#paso-matricula:checked ~ .adm-steps__panels .step-matricula {
+#paso-registro:checked~.adm-steps__panels .step-registro,
+#paso-inscripcion:checked~.adm-steps__panels .step-inscripcion,
+#paso-evaluacion:checked~.adm-steps__panels .step-evaluacion,
+#paso-postulacion:checked~.adm-steps__panels .step-postulacion,
+#paso-aceptacion:checked~.adm-steps__panels .step-aceptacion,
+#paso-matricula:checked~.adm-steps__panels .step-matricula {
   display: block;
 }
 
@@ -183,9 +183,9 @@
 }
 
 .adm-details summary {
-  display: flex; 
-  align-items: center; 
-  justify-content: space-between; 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   padding: 16px 22px;
   background: var(--green);
   color: #fff;
