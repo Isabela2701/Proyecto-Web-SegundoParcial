@@ -3,7 +3,7 @@ import { readFile, mkdir } from 'node:fs/promises'
 import path from 'node:path'
 
 const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe'
-const URL = process.env.QA_URL ?? 'http://127.0.0.1:4173/'
+const URL = process.env.QA_URL ?? 'http://localhost:4173/'
 const outDir = process.env.QA_OUT ?? 'C:/Users/Isabela/AppData/Local/Temp/opencode/espe-shots'
 await mkdir(outDir, { recursive: true })
 
